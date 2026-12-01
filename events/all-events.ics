@@ -2,58 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//IFG Plattform//Events//DE
 BEGIN:VEVENT
-SUMMARY:Christkindlmarkt Ingolstadt - Programm 01.12.2026
-DTSTART;TZID=Europe/Berlin:20261201T110000
-DTEND;TZID=Europe/Berlin:20261201T210000
-DTSTAMP:20261130T230008Z
-UID:christkindlmarkt-ingolstadt-programm-01-12-2026-20261201-1000@ifg-plat
- tform.de
-DESCRIPTION:Dienstag\, 01.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\
- nDie Buden können bei gutem Wetter und weihnachtlicher Atmosphäre eine S
- tunde länger geöffnet bleiben.\n\n\nChristkindlmarkt Theaterplatz\n17:00
-  Uhr: Adventskalender Türchen öffnen\n\n\nKulturzeit Christkindlmarkt Th
- eater\n16:00 - 17:30 Uhr: Winterwunder Schneekugel aus Papier - Künstleri
- n: Tanja Stockhammer\n18:00 - 19:30 Uhr:  Kleine Deko-Häuschen gießen/Gi
- ps - Künstlerin: Beate Matthes
-LOCATION:Theaterplatz\, Theaterplatz\, 85049 Ingolstadt
-X-SCORE:19
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Auslöschung. Ein Zerfall
-DTSTART;TZID=Europe/Berlin:20261201T210000
-DTEND;TZID=Europe/Berlin:20261202T005900
-DTSTAMP:20261130T230008Z
-UID:ausl-schung-ein-zerfall-20261201-2000@ifg-plattform.de
-DESCRIPTION:von Thomas Bernhard • in einer Bearbeitung von Felix Metzner
-  • nach einer Inszenierung am Staatstheater Darmstadt\n\n„Auslöschung
- “ ist der Titel einer Niederschrift\, die Franz-Josef Murau\, Hauptfigur
-  in Thomas Bernhards gleichnamigem Roman\, in seinem letzten Lebensjahr in
-  Rom verfasst hat. Diese Aufzeichnungen waren für Murau unumgänglich gew
- orden\, eine schonungslose Abrechnung mit seiner Familie und seinem „Her
- kunftskomplex“: Schloss Wolfsegg in Oberösterreich. Hier ist Murau aufg
- ewachsen\, von hier hat er sich als Geistesmensch nach Rom geflüchtet. Al
- s seine Eltern bei einem Autounfall ums Leben kommen\, muss Muraus plötzl
- ich Verantwortung übernehmen und eine Entscheidung fällen\, wie er mit s
- einem Erbe umgeht. Thomas Bernhards letzter veröffentlichter Roman ist ei
- ne packende Auseinandersetzung mit den Fesseln unserer Herkunft. Felix Met
- zner brachte die Inszenierung 2024 am Staatstheater Darmstadt heraus.\n\nT
- homas Bernhard (1931 – 1989) ist einer der bedeutendsten deutschspra
- chigen Autoren des 20.  Jahrhunderts\, der für seine literarischen Ab
- rechnungen mit der Gesellschaft bekannt ist. Seine zahlreichen Erzählunge
- n\, Romane und Theater stücke\, lösten Skandale und öffentliche Debatte
- n aus\; so zum Beispiel die Uraufführung seines Stückes „Helden platz
- “\, das er zum 50.  Jahrestag des Anschlusses von Österreich an Naz
- i-Deutschland schrieb. Daniel Scholz spielt Murau\, er ist ehemaliges Ense
- mblemitglied des Staatstheaters Darmstadt und aktuell zu sehen in der Fern
- sehserie „Die Spreewaldklinik“.
-LOCATION:Studio im Herzogskasten\, Theaterplatz\, 85049 Ingolstadt
-X-SCORE:10
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 02.12.2026
 DTSTART;TZID=Europe/Berlin:20261202T110000
 DTEND;TZID=Europe/Berlin:20261202T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-02-12-2026-20261202-1000@ifg-plat
  tform.de
 DESCRIPTION:Mittwoch\, 02.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\
@@ -71,7 +23,7 @@ SUMMARY:Arbeitsplatz am Bauzaun - Macht und Ohnmacht bei den Demonstration
  en gegen die Wiederaufarbeitungsanlage in Wackersdorf
 DTSTART;TZID=Europe/Berlin:20261202T190000
 DTEND;TZID=Europe/Berlin:20261202T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:arbeitsplatz-am-bauzaun-macht-und-ohnmacht-bei-den-demonstrationen-geg
  en-die-wiederaufarbeitungsanlage-in-wackersdorf-20261202-1800@ifg-plattfor
  m.de
@@ -111,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:vhs-Film am Mittwoch: Konklave
 DTSTART;TZID=Europe/Berlin:20261202T193000
 DTEND;TZID=Europe/Berlin:20261202T221500
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:vhs-film-am-mittwoch-konklave-20261202-1830@ifg-plattform.de
 DESCRIPTION:Ein fesselndes Drama über Intrigen\, Verantwortung und Entsch
  eidungen hinter verschlossenen Türen.\n\nDer Papst ist unerwartet verstor
@@ -134,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Paint Night by Marnie
 DTSTART;TZID=Europe/Berlin:20261202T200000
 DTEND;TZID=Europe/Berlin:20261202T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:paint-night-by-marnie-20261202-1900@ifg-plattform.de
 DESCRIPTION:Weihnachtskarten in Aquarell\n\nEinlass: 19:00\n\nBei den Pain
  t Night Workshops wirst du Schritt für Schritt angeleitet.\nDu lernst Tec
@@ -150,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:Herzliche Einladung zur Buchvorstellung!
 DTSTART;TZID=Europe/Berlin:20261202T200000
 DTEND;TZID=Europe/Berlin:20261202T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:herzliche-einladung-zur-buchvorstellung-20261202-1900@ifg-plattform.de
 DESCRIPTION:Gesunde Gewürze\n\nNeu im Shop: 24 Heilpflanzen in Küche\, M
  edizin und Garten!\nSchon lange haben wir den Wunsch gehegt\, einmal das F
@@ -178,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:TRAIN 4 CHANGE: Stark gegen Mobbing. Stark in Konflikten.
 DTSTART;TZID=Europe/Berlin:20261202T200000
 DTEND;TZID=Europe/Berlin:20261202T223000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:train-4-change-stark-gegen-mobbing-stark-in-konflikten-20261202-1900@i
  fg-plattform.de
 DESCRIPTION:Aufrecht aus dem Konflikt: Wie dein Körper deine Stimmung ver
@@ -234,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:Ines Procter
 DTSTART;TZID=Europe/Berlin:20261202T210000
 DTEND;TZID=Europe/Berlin:20261203T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:ines-procter-20261202-2000@ifg-plattform.de
 DESCRIPTION:Bäsd off „Die Närrische Putzfraa“\n\nEinlass: 19:00\n\nS
  eit 2015 in den Mainfrankensälen bei der Fastnacht in Franken zu putzen\,
@@ -259,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Draußen Vor Der Tür
 DTSTART;TZID=Europe/Berlin:20261202T210000
 DTEND;TZID=Europe/Berlin:20261202T233000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:drau-en-vor-der-t-r-20261202-2000@ifg-plattform.de
 DESCRIPTION:Schauspiel\n\nEinlass: 19:40\n\nEin Mann kommt aus dem Krieg z
  urück – und findet keinen Platz mehr im Leben. Beckmann heißt er – a
@@ -291,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:Auslöschung. Ein Zerfall
 DTSTART;TZID=Europe/Berlin:20261202T210000
 DTEND;TZID=Europe/Berlin:20261203T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:ausl-schung-ein-zerfall-20261202-2000@ifg-plattform.de
 DESCRIPTION:von Thomas Bernhard • in einer Bearbeitung von Felix Metzner
   • nach einer Inszenierung am Staatstheater Darmstadt\n\n„Auslöschung
@@ -322,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine
 DTSTART;TZID=Europe/Berlin:20261203T110000
 DTEND;TZID=Europe/Berlin:20261204T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230008Z
 UID:stadtkantine-20261203-1000@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -342,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 03.12.2026
 DTSTART;TZID=Europe/Berlin:20261203T110000
 DTEND;TZID=Europe/Berlin:20261203T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-03-12-2026-20261203-1000@ifg-plat
  tform.de
 DESCRIPTION:Donnerstag\, 03.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00\nD
@@ -361,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:Joe Bawelino – Gige Brunner Duo
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261204T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:joe-bawelino-gige-brunner-duo-20261203-1800@ifg-plattform.de
 DESCRIPTION:20 Finger auf zwei Gitarren: Angesichts der überbordenden Fä
  higkeiten der beiden Protagonisten verspricht dieses Konzert ein gewaltige
@@ -382,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:excelsis-immersive-lichtshow-20261203-1800@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 17:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -404,10 +356,37 @@ LOCATION:Münster Zur Schönen Unserer Lieben Frau\, Kreuzstraße 1\, 8504
 X-SCORE:19
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Warum ist moderne Kunst Kunst – und warum ist sie so teuer?
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T210000
+DTSTAMP:20261201T230013Z
+UID:warum-ist-moderne-kunst-kunst-und-warum-ist-sie-so-teuer-20261203-1800
+ @ifg-plattform.de
+DESCRIPTION:Interaktiver Kunstworkshop mit dem Künstler Sergej Bazhenov |
+  Juli Community Ingolstadt\n\nEinlass: 18:00\n\n**Moderne Kunst – Meiste
+ rwerk oder geniales Marketing?**\n\nWarum kosten manche Kunstwerke Million
+ en\, während man bei anderen denkt: „Das könnte ich auch!“?\n\nJuli 
+ Community lädt im Rahmen der Projektreihe „Berührungspunkte“ (Точ
+ ки соприкосновения) zu einem interaktiven Kunstworkshop m
+ it dem Künstler Sergej Bazhenov ein.\n\nEntdeckt zeitgenössische Kunst a
+ us neuen Perspektiven\, diskutiert über ihren Wert\, gestaltet gemeinsam 
+ eine Installation und gewinnt mit etwas Glück ein Originalgemälde des K
+ ünstlers!\n\nKeine Vorkenntnisse nötig – Neugier genügt!\n\n**3. Deze
+ mber 2026 | 18:00–20:00 Uhr**\nVronis Ratschhaus\, Donaustraße 1\, Ingo
+ lstadt\n\nVeranstaltungssprache: Russisch.\nTeilnahme kostenlos. Freiwilli
+ ge Beiträge zur Deckung der Organisationskosten sind willkommen.\n\nOrgan
+ isatorische und kommunikative Unterstützung: Juli Community – eine von 
+ Yuliia Veikht gegründete interkulturelle Initiative für Kultur\, Kreativ
+ ität\, Networking und gemeinsame Projekte in Ingolstadt\, Bayern.
+LOCATION:Vronis Ratschhaus\, Donaustraße 1\, 85049 Ingolstadt\, https://w
+ ww.ratschhaus.de/?utm_source=chatgpt.com
+X-SCORE:13
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Frederik Köster - Dark Matter
 DTSTART;TZID=Europe/Berlin:20261203T200000
 DTEND;TZID=Europe/Berlin:20261204T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:frederik-k-ster-dark-matter-20261203-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\n"Nach den jahrelangen Working Bands wie dem 
  „Frederik Köster Quartett“ und „die Verwandlung“ ist der Kölner 
@@ -426,10 +405,28 @@ LOCATION:Städtische Galerie im Theater\, Schloßlände 1\, 85049 Ingolsta
 X-SCORE:23
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Besser als Fernsehen
+DTSTART;TZID=Europe/Berlin:20261203T203000
+DTEND;TZID=Europe/Berlin:20261203T220000
+DTSTAMP:20261201T230008Z
+UID:besser-als-fernsehen-20261203-1930@ifg-plattform.de
+DESCRIPTION:In der Glotze kommt immer nur der gleiche langweilige Blödsin
+ n? Wir schaffen Abhilfe!\n\nEinlass: 19:00\n\nPascal Simon\, Jens Rohrer\,
+  Dominik Neumayr und Neuzugang Daniela Plößner sind wie immer eure Gastg
+ eber.\n\nGäste: Michael C. Bergau\, Musik: Ben Pandelka\n\nIn der Glotze 
+ kommt immer nur der gleiche langweilige Blödsinn? Wir schaffen Abhilfe! M
+ it einem Mix aus Literatur\, Musik und Comedy und dem unvergleichlichen Ge
+ fühl einer Live-Performance vertreiben wir euch die Sorgen des Alltags. O
+ b wir nun extravagant gut\, oder übertrieben krass okay sind\, bleibt dah
+ ingestellt. Immerhin sind wir besser als Fernsehen.
+LOCATION:KAP94\, Jahnstraße 1a\, 85049 Ingolstadt
+X-SCORE:21
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tom &amp\; Basti
 DTSTART;TZID=Europe/Berlin:20261203T210000
 DTEND;TZID=Europe/Berlin:20261204T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:tom-amp-basti-20261203-2000@ifg-plattform.de
 DESCRIPTION:zwoaschneidig\n\nEinlass: 19:00\n\nIm jüngsten\, mittlerweil
  e fünften Bühnenprogramm zwoaschneidig nehmen Tom &amp\; Basti ihre We
@@ -446,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:4. Abonnementkonzert
 DTSTART;TZID=Europe/Berlin:20261203T210000
 DTEND;TZID=Europe/Berlin:20261204T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:4-abonnementkonzert-20261203-2000@ifg-plattform.de
 DESCRIPTION:Kolja Blacher: Violine &amp\; Leitung\n\nSein Name steht für 
  höchste Qualität. Als Violinist\, Pädagoge und Konzertmeister der Berli
@@ -464,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:Discu:theque mit Captain Yossarian
 DTSTART;TZID=Europe/Berlin:20261203T210000
 DTEND;TZID=Europe/Berlin:20261204T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230009Z
 UID:discu-theque-mit-captain-yossarian-20261203-2000@ifg-plattform.de
 DESCRIPTION:Am 3. Dezember geht Discu:theque in die nächste Runde – die
  smal erstmals im ELFI creative space. Zu Gast ist Manuel da Coll alias Cap
@@ -497,7 +494,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 04.12.2026
 DTSTART;TZID=Europe/Berlin:20261204T110000
 DTEND;TZID=Europe/Berlin:20261204T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-04-12-2026-20261204-1000@ifg-plat
  tform.de
 DESCRIPTION:Freitag\, 04.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00 Uhr\n
@@ -518,7 +515,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine
 DTSTART;TZID=Europe/Berlin:20261204T190000
 DTEND;TZID=Europe/Berlin:20261205T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230008Z
 UID:stadtkantine-20261204-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -538,7 +535,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261204T190000
 DTEND;TZID=Europe/Berlin:20261204T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:excelsis-immersive-lichtshow-20261204-1800@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 17:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -563,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:Chris Boettcher
 DTSTART;TZID=Europe/Berlin:20261204T210000
 DTEND;TZID=Europe/Berlin:20261205T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:chris-boettcher-20261204-2000@ifg-plattform.de
 DESCRIPTION:Baby Boomer\n\nEinlass: 19:00\n\nSie hatten ein tolles Leben\,
   sie wuchsen auf als es Deutschland am Besten ging. Ihre Welt war noch ros
@@ -599,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:Auslöschung. Ein Zerfall
 DTSTART;TZID=Europe/Berlin:20261204T210000
 DTEND;TZID=Europe/Berlin:20261205T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:ausl-schung-ein-zerfall-20261204-2000@ifg-plattform.de
 DESCRIPTION:von Thomas Bernhard • in einer Bearbeitung von Felix Metzner
   • nach einer Inszenierung am Staatstheater Darmstadt\n\n„Auslöschung
@@ -630,7 +627,7 @@ BEGIN:VEVENT
 SUMMARY:„MaJuRo" - Live im kiss the kiesch - Eintritt frei!
 DTSTART;TZID=Europe/Berlin:20261204T210000
 DTEND;TZID=Europe/Berlin:20261204T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:majuro-live-im-kiss-the-kiesch-eintritt-frei-20261204-2000@ifg-plattfo
  rm.de
 DESCRIPTION:LIVE-MUSIK im kiesch\n\nEinlass: 19:00\n\nMaJuRo ist eine Fusi
@@ -652,7 +649,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 05.12.2026
 DTSTART;TZID=Europe/Berlin:20261205T110000
 DTEND;TZID=Europe/Berlin:20261205T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-05-12-2026-20261205-1000@ifg-plat
  tform.de
 DESCRIPTION:Samstag\, 05.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00 Uhr\n
@@ -674,7 +671,7 @@ SUMMARY:Verkauf von Büchern (modernes und historisches Antiquariat)\, Zin
  nfiguren und mehr...
 DTSTART;TZID=Europe/Berlin:20261205T110000
 DTEND;TZID=Europe/Berlin:20261205T160000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:verkauf-von-b-chern-modernes-und-historisches-antiquariat-zinnfiguren-
  und-mehr-20261205-1000@ifg-plattform.de
 DESCRIPTION:Buchverkauf im Armeemuseum\n\nDas Armeemuseum lädt am 5. Deze
@@ -698,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:2. Matinee im Advent mit Georg Staudacher
 DTSTART;TZID=Europe/Berlin:20261205T130000
 DTEND;TZID=Europe/Berlin:20261206T005900
-DTSTAMP:20261130T230013Z
+DTSTAMP:20261201T230012Z
 UID:2-matinee-im-advent-mit-georg-staudacher-20261205-1200@ifg-plattform.d
  e
 DESCRIPTION:30 Minuten Orgelmusik zur Adventszeit\n\nEinlass: 11:40\n\n…
@@ -728,7 +725,7 @@ BEGIN:VEVENT
 SUMMARY:Tag der offenen Tür bei DigiTrain
 DTSTART;TZID=Europe/Berlin:20261205T130000
 DTEND;TZID=Europe/Berlin:20261205T160000
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230007Z
 UID:tag-der-offenen-t-r-bei-digitrain-20261205-1200@ifg-plattform.de
 DESCRIPTION:KI\, Robotik und Coding zum Ausprobieren: Mitmach-Stationen f
  ür Kinder und Familien\, Kurzworkshops für Erwachsene. Kostenlos\, ohne 
@@ -753,7 +750,7 @@ BEGIN:VEVENT
 SUMMARY:Teufelssteinfest - Black Metal Festival
 DTSTART;TZID=Europe/Berlin:20261205T160000
 DTEND;TZID=Europe/Berlin:20261206T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:teufelssteinfest-black-metal-festival-20261205-1500@ifg-plattform.de
 DESCRIPTION:Black und Death Metal Festival in der Fonte79 Ingolstadt\n\nEi
  nlass: 14:30\n\nAm Samstag\, den 05.12.2026\, findet zum zweiten Mal das T
@@ -767,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:„Nikolausch“ Kleiner Weihnachtsmarkt im Zehenthof
 DTSTART;TZID=Europe/Berlin:20261205T180000
 DTEND;TZID=Europe/Berlin:20261206T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:nikolausch-kleiner-weihnachtsmarkt-im-zehenthof-20261205-1700@ifg-plat
  tform.de
 DESCRIPTION:Stimmungsvolle Live-Musik und liebevoll handgemachte Produkte 
@@ -785,7 +782,7 @@ BEGIN:VEVENT
 SUMMARY:Kuschelparty Ingolstadt Dezember
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261205T230000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:kuschelparty-ingolstadt-dezember-20261205-1800@ifg-plattform.de
 DESCRIPTION:Geborgenheit\, Wärme\, Begegnung\, Nähe spüren\, Grenzen ac
  hten\, Vertrauen\, Entspannung\, Regeneration - ein Ort für dich.\n\nEinl
@@ -810,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:SAUNANACHT WEIHNACHTSGESCHICHTEN
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261206T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:saunanacht-weihnachtsgeschichten-20261205-1800@ifg-plattform.de
 DESCRIPTION:Festliche Wohlfühlmomente\n\nEinlass: 10:00\n\nSpürt den Zau
  ber der Weihnacht\nWenn es draußen kalt und ungemütlich wird\, laden wir
@@ -828,7 +825,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS Live – Ihor Kordiuk
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261205T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-live-ihor-kordiuk-20261205-1800@ifg-plattform.de
 DESCRIPTION:Neoklassische Interpretation &amp\; zeitlose Meisterwerke\n\nE
  inlass: 17:45\n\nErleben Sie die 360-Grad-Lichtshow EXCELSIS in einer exkl
@@ -855,7 +852,7 @@ BEGIN:VEVENT
 SUMMARY:Blue Skies
 DTSTART;TZID=Europe/Berlin:20261205T203000
 DTEND;TZID=Europe/Berlin:20261206T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:blue-skies-20261205-1930@ifg-plattform.de
 DESCRIPTION:basierend auf dem Roman „Blue Skies“ von T. Coraghessan Bo
  yle\n\nIn Kalifornien lässt die Hitze regelmäßig alles in Flammen auf g
@@ -885,7 +882,7 @@ BEGIN:VEVENT
 SUMMARY:Noize Attack Vol. 20
 DTSTART;TZID=Europe/Berlin:20261205T210000
 DTEND;TZID=Europe/Berlin:20261206T004000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:noize-attack-vol-20-20261205-2000@ifg-plattform.de
 DESCRIPTION:Hybrid Rage · Dunning Kruger · Imperial Exit\n\nEinlass: 19:
  00\n\nHybrid Rage holen den Festivalsound der späten 90er und 2000er ins 
@@ -899,7 +896,7 @@ BEGIN:VEVENT
 SUMMARY:Die große Kevin-Reichelt-Show
 DTSTART;TZID=Europe/Berlin:20261205T213000
 DTEND;TZID=Europe/Berlin:20261206T000000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:die-gro-e-kevin-reichelt-show-20261205-2030@ifg-plattform.de
 DESCRIPTION:Die Late Night Show für Ingolstadt\n\nEinlass: 19:30\n\nEine 
  Late-Night-Show – live\, modern und für alle: Ingolstadts Entertainer u
@@ -916,7 +913,7 @@ BEGIN:VEVENT
 SUMMARY:90er &amp\; 2000er Megaparty
 DTSTART;TZID=Europe/Berlin:20261205T220000
 DTEND;TZID=Europe/Berlin:20261206T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:90er-amp-2000er-megaparty-20261205-2100@ifg-plattform.de
 DESCRIPTION:Deine Retroparty !\n\nEinlass: 21:00\n\nJippie! Die wohl beste
   Party der Stadt\, mit einer immer wechselnden Deko und immer neuen Eventi
@@ -936,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:WAREHOUSE RAVE INGOLSTADT
 DTSTART;TZID=Europe/Berlin:20261206T000000
 DTEND;TZID=Europe/Berlin:20261206T060000
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230009Z
 UID:warehouse-rave-ingolstadt-20261205-2300@ifg-plattform.de
 DESCRIPTION:Heat of Beat\n\nEinlass: 23:00\n\nINGOLSTADT\, MACHT EUCH BERE
  IT! \n\nAm 05.12.2026 verwandeln wir die Halle 9 direkt am Ingolstädter H
@@ -956,7 +953,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 06.12.2026
 DTSTART;TZID=Europe/Berlin:20261206T110000
 DTEND;TZID=Europe/Berlin:20261206T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-06-12-2026-20261206-1000@ifg-plat
  tform.de
 DESCRIPTION:Sonntag\, 06.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\n
@@ -978,7 +975,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtskugeln gestalten mit ADUI
 DTSTART;TZID=Europe/Berlin:20261206T110000
 DTEND;TZID=Europe/Berlin:20261207T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:weihnachtskugeln-gestalten-mit-adui-20261206-1100@ifg-plattform.de
 RRULE:FREQ=WEEKLY;UNTIL=20261220T225959Z;INTERVAL=1;BYDAY=SU
 DESCRIPTION:Kinderaktion\n\nTaucht ein in die festliche Adventsstimmung un
@@ -995,7 +992,7 @@ BEGIN:VEVENT
 SUMMARY:Kostenlose Führung im Museum des Ersten Weltkriegs
 DTSTART;TZID=Europe/Berlin:20261206T150000
 DTEND;TZID=Europe/Berlin:20261206T170000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:kostenlose-f-hrung-im-museum-des-ersten-weltkriegs-20261206-1400@ifg-p
  lattform.de
 DESCRIPTION:Der Erste Weltkrieg - die Urkatastrophe des 20. Jahrhunderts\n
@@ -1017,7 +1014,7 @@ BEGIN:VEVENT
 SUMMARY:Audi Race Bar präsentiert: Formel 1® live
 DTSTART;TZID=Europe/Berlin:20261206T150000
 DTEND;TZID=Europe/Berlin:20261207T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:audi-race-bar-pr-sentiert-formel-1-live-20261206-1400@ifg-plattform.de
 DESCRIPTION:mit der Übertragung des Rennens aus Abu Dhabi\n\nEinlass: 12:
  30\n\nErlebt gemeinsam mit Familie\, Freunden und Kollegen live die Formel
@@ -1034,7 +1031,7 @@ BEGIN:VEVENT
 SUMMARY:Blue Skies
 DTSTART;TZID=Europe/Berlin:20261206T150000
 DTEND;TZID=Europe/Berlin:20261207T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:blue-skies-20261206-1400@ifg-plattform.de
 DESCRIPTION:basierend auf dem Roman „Blue Skies“ von T. Coraghessan Bo
  yle\n\nIn Kalifornien lässt die Hitze regelmäßig alles in Flammen auf g
@@ -1064,7 +1061,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261206T170000
 DTEND;TZID=Europe/Berlin:20261206T173000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-immersive-lichtshow-20261206-1600@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 15:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -1089,7 +1086,7 @@ BEGIN:VEVENT
 SUMMARY:Das kleine Gespenst
 DTSTART;TZID=Europe/Berlin:20261206T173000
 DTEND;TZID=Europe/Berlin:20261207T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:das-kleine-gespenst-20261206-1630@ifg-plattform.de
 DESCRIPTION:von Otfried Preußler • ab 3 Jahren\n\nJede Nacht\, punktgen
  au zur Geisterstunde\, erwacht das kleine Gespenst. Fröhlich flitzt es du
@@ -1119,7 +1116,7 @@ BEGIN:VEVENT
 SUMMARY:Gemeinsam durch den Advent
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTEND;TZID=Europe/Berlin:20261207T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:gemeinsam-durch-den-advent-20261206-1700@ifg-plattform.de
 DESCRIPTION:Konzert in St. Markus\n\nAm 2. Advent\, Sonntag\, 6. Dezember 
  2026\, um 17 Uhr\, laden die musikalischen Gruppen von St. Markus wieder z
@@ -1154,7 +1151,7 @@ BEGIN:VEVENT
 SUMMARY:The Funny Valentines: A Swingin’ Night
 DTSTART;TZID=Europe/Berlin:20261206T193000
 DTEND;TZID=Europe/Berlin:20261206T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:the-funny-valentines-a-swingin-night-20261206-1830@ifg-plattform.de
 DESCRIPTION:Vorweihnachtlicher Vokal-Zauber mit The Funny Valentines\n\nEi
  nlass: 17:30\n\n“It’s the night before Christmas and all through the b
@@ -1173,7 +1170,7 @@ BEGIN:VEVENT
 SUMMARY:Lisa Feller
 DTSTART;TZID=Europe/Berlin:20261206T200000
 DTEND;TZID=Europe/Berlin:20261207T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:lisa-feller-20261206-1900@ifg-plattform.de
 DESCRIPTION:„Schön für dich!“\n\nEinlass: 18:00\n\nLisa Feller komm
  t am Sonntag\, den 06.12.2026 um 19:00 Uhr mit ihrem neuen Programm „Sch
@@ -1211,7 +1208,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 07.12.2026
 DTSTART;TZID=Europe/Berlin:20261207T110000
 DTEND;TZID=Europe/Berlin:20261207T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-07-12-2026-20261207-1000@ifg-plat
  tform.de
 DESCRIPTION:Montag\, 07.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\nD
@@ -1228,7 +1225,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 08.12.2026
 DTSTART;TZID=Europe/Berlin:20261208T110000
 DTEND;TZID=Europe/Berlin:20261208T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-08-12-2026-20261208-1000@ifg-plat
  tform.de
 DESCRIPTION:Dienstag\, 08.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\
@@ -1242,11 +1239,11 @@ LOCATION:Theaterplatz\, Theaterplatz\, 85049 Ingolstadt
 X-SCORE:19
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:T.Raum.Phase #06
+SUMMARY:Letzte T.Raum.Phase #06
 DTSTART;TZID=Europe/Berlin:20261208T210000
 DTEND;TZID=Europe/Berlin:20261208T220000
-DTSTAMP:20261130T230007Z
-UID:t-raum-phase-06-20261208-2000@ifg-plattform.de
+DTSTAMP:20261201T230007Z
+UID:letzte-t-raum-phase-06-20261208-2000@ifg-plattform.de
 DESCRIPTION:T.Raum.Phase #06 – Anëira: Die Stadt\, in der Träume abgeg
  eben werden\n\nEinlass: 19:00\n\nT.Raum.Phase #06 – Anëira: Die Stadt\,
   in der Träume abgegeben werden\n\nWillkommen in Anëira – einer Stadt 
@@ -1276,7 +1273,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 09.12.2026
 DTSTART;TZID=Europe/Berlin:20261209T110000
 DTEND;TZID=Europe/Berlin:20261209T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-09-12-2026-20261209-1000@ifg-plat
  tform.de
 DESCRIPTION:Mittwoch\, 09.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\
@@ -1294,7 +1291,7 @@ SUMMARY:Neue Räume für die Konkrete Kunst – Vom Planen und „Einricht
  en” des MKKD
 DTSTART;TZID=Europe/Berlin:20261209T190000
 DTEND;TZID=Europe/Berlin:20261209T200000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:neue-r-ume-f-r-die-konkrete-kunst-vom-planen-und-einrichten-des-mkkd-2
  0261209-1800@ifg-plattform.de
 DESCRIPTION:Vortrag von Kurator Dr. Mathias Listl\n\nEinlass: 17:45\n\nKna
@@ -1315,7 +1312,7 @@ BEGIN:VEVENT
 SUMMARY:The BEST of Black Gospel
 DTSTART;TZID=Europe/Berlin:20261209T203000
 DTEND;TZID=Europe/Berlin:20261209T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:the-best-of-black-gospel-20261209-1930@ifg-plattform.de
 DESCRIPTION:Eine Auswahl der besten Gospelsänger der USA\n\nEinlass: 18:3
  0\n\nDie Gospelsensation "The BEST of Black Gospel" aus den USA kommt erne
@@ -1335,7 +1332,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine
 DTSTART;TZID=Europe/Berlin:20261210T110000
 DTEND;TZID=Europe/Berlin:20261211T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230009Z
 UID:stadtkantine-20261210-1000@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -1355,7 +1352,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 10.12.2026
 DTSTART;TZID=Europe/Berlin:20261210T110000
 DTEND;TZID=Europe/Berlin:20261210T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-10-12-2026-20261210-1000@ifg-plat
  tform.de
 DESCRIPTION:Donnerstag\, 10.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uh
@@ -1375,7 +1372,7 @@ SUMMARY:Sonne\, Mond und Sterne. Die Reitgarnitur des Kurfürsten Maximili
  an I. von Bayern
 DTSTART;TZID=Europe/Berlin:20261210T190000
 DTEND;TZID=Europe/Berlin:20261210T200000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:sonne-mond-und-sterne-die-reitgarnitur-des-kurf-rsten-maximilian-i-von
  -bayern-20261210-1800@ifg-plattform.de
 DESCRIPTION:Kuratorenführung am Abend\n\nDie prunkvolle Reitgarnitur\, di
@@ -1394,7 +1391,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261210T190000
 DTEND;TZID=Europe/Berlin:20261210T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-immersive-lichtshow-20261210-1800@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 17:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -1419,7 +1416,7 @@ BEGIN:VEVENT
 SUMMARY:Farbe Form Freiheit – kreativ auf Leinwand
 DTSTART;TZID=Europe/Berlin:20261210T190000
 DTEND;TZID=Europe/Berlin:20261210T220000
-DTSTAMP:20261130T230010Z
+DTSTAMP:20261201T230010Z
 UID:farbe-form-freiheit-kreativ-auf-leinwand-20261210-1800@ifg-plattform.d
  e
 DESCRIPTION:Für Erwachsene · 3 Stunden · Material inklusive\n\nEinlass:
@@ -1441,7 +1438,7 @@ BEGIN:VEVENT
 SUMMARY:cultural.disaster LIVE im Griesmüller
 DTSTART;TZID=Europe/Berlin:20261210T200000
 DTEND;TZID=Europe/Berlin:20261210T230000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:cultural-disaster-live-im-griesm-ller-20261210-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 16:00\n\nEs ist wieder Zeit für LIVE Musik in der Br
  auerei. Seid dabei wenn cultural.disaster live und unplugged für uns spie
@@ -1460,7 +1457,7 @@ BEGIN:VEVENT
 SUMMARY:Las Tangueras
 DTSTART;TZID=Europe/Berlin:20261210T200000
 DTEND;TZID=Europe/Berlin:20261211T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:las-tangueras-20261210-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nVier Frauen. Eine Leidenschaft. Puro Tango.\
  n\n\nVier internationale 'Musikerinnen begegnen sich in der faszinierenden
@@ -1488,7 +1485,7 @@ BEGIN:VEVENT
 SUMMARY:BlaBla Comedy
 DTSTART;TZID=Europe/Berlin:20261210T203000
 DTEND;TZID=Europe/Berlin:20261211T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:blabla-comedy-20261210-1930@ifg-plattform.de
 DESCRIPTION:Einlass: 19:00\n\nMehr als nur eine Show: BLABLA Comedy steht 
  für ehrliche\, ungeskriptete Stand-up-Comedy ohne künstliche Distanz zwi
@@ -1503,7 +1500,7 @@ BEGIN:VEVENT
 SUMMARY:Rad Gumbo &amp\; Günter Grünwald
 DTSTART;TZID=Europe/Berlin:20261210T210000
 DTEND;TZID=Europe/Berlin:20261211T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:rad-gumbo-amp-g-nter-gr-nwald-20261210-2000@ifg-plattform.de
 DESCRIPTION:Bayerisches Kabarett trifft Southern Blues\n\nEinlass: 19:00\n
  \nGünter Grünwald ist einer der ganz großen bayerischen Kabarettisten u
@@ -1530,7 +1527,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 11.12.2026
 DTSTART;TZID=Europe/Berlin:20261211T110000
 DTEND;TZID=Europe/Berlin:20261211T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-11-12-2026-20261211-1000@ifg-plat
  tform.de
 DESCRIPTION:Freitag\, 11.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00 Uhr\n
@@ -1550,7 +1547,7 @@ BEGIN:VEVENT
 SUMMARY:Mercadillo Navideño Lat-IN
 DTSTART;TZID=Europe/Berlin:20261211T170000
 DTEND;TZID=Europe/Berlin:20261212T005900
-DTSTAMP:20261130T230013Z
+DTSTAMP:20261201T230012Z
 UID:mercadillo-navide-o-lat-in-20261211-1600@ifg-plattform.de
 DESCRIPTION:(Deutsch unten) \n¡Falta poco para celebrar juntos la Navidad
   al estilo latino! 🎄\n\n📅 Viernes 11 de diciembre\, a partir de las 
@@ -1592,7 +1589,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261212T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230009Z
 UID:stadtkantine-20261211-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -1612,7 +1609,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-immersive-lichtshow-20261211-1800@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 17:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -1637,7 +1634,7 @@ BEGIN:VEVENT
 SUMMARY:Jan van Weyde
 DTSTART;TZID=Europe/Berlin:20261211T210000
 DTEND;TZID=Europe/Berlin:20261212T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:jan-van-weyde-20261211-2000@ifg-plattform.de
 DESCRIPTION:IMMER WEYDER...\n\nEinlass: 19:00\n\nAller guten Dinge sind Dr
  ei! Und daher heißt es ab März 2026:\n\nVorhang auf und Applaus für das
@@ -1664,7 +1661,7 @@ BEGIN:VEVENT
 SUMMARY:SWAP KONZERTREIHE: SUSI LOTTER QUINTETT
 DTSTART;TZID=Europe/Berlin:20261211T210000
 DTEND;TZID=Europe/Berlin:20261211T223000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:swap-konzertreihe-susi-lotter-quintett-20261211-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 12:30\n\nDas Susi Lotter Quintett vereint fünf aufs
  trebende Musiker:innen und Freund:innen\, die sich an der Hochschule für
@@ -1692,7 +1689,7 @@ BEGIN:VEVENT
 SUMMARY:Eingeschneit
 DTSTART;TZID=Europe/Berlin:20261211T210000
 DTEND;TZID=Europe/Berlin:20261211T233000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:eingeschneit-20261211-2000@ifg-plattform.de
 DESCRIPTION:Komödie\n\nEinlass: 19:40\n\nExtreme Situationen erfordern ex
  treme Maßnahmen – nach diesem Motto handelt die quirlige Seniorin Judit
@@ -1728,10 +1725,44 @@ LOCATION:Stadttheater Neuburg\, Residenzstraße A67\, 86633 Neuburg an der
 X-SCORE:18
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:„Serkan Özkan" - Live im kiss the kiesch - Eintritt frei!
+DTSTART;TZID=Europe/Berlin:20261211T210000
+DTEND;TZID=Europe/Berlin:20261211T224500
+DTSTAMP:20261201T230008Z
+UID:serkan-zkan-live-im-kiss-the-kiesch-eintritt-frei-20261211-2000@ifg-pl
+ attform.de
+DESCRIPTION:Deutsche Poesie in anatolischen Klängen\n\nEinlass: 19:00\n\n
+ Serkan Özkan - Deutsche Poesie in anatolischen Klängen\n\nAls Musiker un
+ d Saz-Spieler hat Serkan Özkan am 2. Oktober sein neues Musikprojekt „F
+ reundschaft“ veröffentlicht\, in dem er Gedichte von Friedrich Hölderl
+ in mit traditioneller anatolischer Musik und der Saz (Bağlama) vertonte.\
+ n\nDas Projekt schlägt eine Brücke zwischen deutscher Literaturgeschicht
+ e und anatolischer Musikphilosophie.\n\nIm kiss the kiesch erhaltet ihr Ei
+ nblick in sein neuestes Projekt. \n\nFreut euch auf Serkan Özkan! \n\nKon
+ zert findet auf Hutbasis statt. \nEintritt frei! \nHutspende erwünscht.
+LOCATION:kiss the kiesch\, Pfarrgasse 8\, 85049 Ingolstadt
+X-SCORE:17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Skurreal &amp\; BlackRiverFest
+DTSTART;TZID=Europe/Berlin:20261211T213000
+DTEND;TZID=Europe/Berlin:20261212T005900
+DTSTAMP:20261201T230008Z
+UID:skurreal-amp-blackriverfest-20261211-2030@ifg-plattform.de
+DESCRIPTION:Haphazard &amp\; Party\n\nEinlass: 19:30\n\nWe are Haphazard\,
+  a young rock band from Karlsruhe. Our dream of writing our own 70s-inspir
+ ed heavy rock became a reality in 2023.\nOur sound is characterized by psy
+ chedelic elements\, powerful guitar riffs\, and an authentic live energy.\
+ nWith our blend of vintage flair and fresh creativity\, we stand for handm
+ ade pure rock that brings the spirit of the past to life.
+LOCATION:KAP94\, Jahnstraße 1a\, 85049 Ingolstadt
+X-SCORE:26
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 12.12.2026
 DTSTART;TZID=Europe/Berlin:20261212T110000
 DTEND;TZID=Europe/Berlin:20261212T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-12-12-2026-20261212-1000@ifg-plat
  tform.de
 DESCRIPTION:Samstag\, 12.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00\nDie 
@@ -1752,7 +1783,7 @@ BEGIN:VEVENT
 SUMMARY:Unsere Stadt. Unser Orchester
 DTSTART;TZID=Europe/Berlin:20261212T110000
 DTEND;TZID=Europe/Berlin:20261212T190000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:unsere-stadt-unser-orchester-20261212-1000@ifg-plattform.de
 DESCRIPTION:Einlass: 09:45\n\nWie lange kann Musik erklingen\, wenn eine g
  anze Stadt zusammenhält? Am 12. Dezember lädt die Kammerphilharmonie Ing
@@ -1776,7 +1807,7 @@ BEGIN:VEVENT
 SUMMARY:Brauereiführung
 DTSTART;TZID=Europe/Berlin:20261212T160000
 DTEND;TZID=Europe/Berlin:20261212T180000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:brauereif-hrung-20261212-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 10:00\n\nBei unseren regelmäßigen Brauereiführunge
  n führen wir dich ein in die Biergeschichte der Stadt und unserer Brauere
@@ -1795,7 +1826,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20261212T180000
 DTEND;TZID=Europe/Berlin:20261213T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20261212-1700@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -1823,7 +1854,7 @@ BEGIN:VEVENT
 SUMMARY:THERMENKONZERT MIT SOULSISTER
 DTSTART;TZID=Europe/Berlin:20261212T190000
 DTEND;TZID=Europe/Berlin:20261212T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:thermenkonzert-mit-soulsister-20261212-1800@ifg-plattform.de
 DESCRIPTION:Musik für die Seele\n\nEinlass: 10:00\n\nMit geballter Frauen
  power läuten wir das Jahresende ein. Während draußen der Winter Einzug 
@@ -1839,7 +1870,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261213T000000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20261212-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -1861,7 +1892,7 @@ BEGIN:VEVENT
 SUMMARY:Noize Attack Vol. 21 - 20 Jahre Popstar Killers
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261213T004000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:noize-attack-vol-21-20-jahre-popstar-killers-20261212-1830@ifg-plattfo
  rm.de
 DESCRIPTION:Popstar Killers · Molutov · Bored Nation · Zach Mathieu · 
@@ -1883,7 +1914,7 @@ BEGIN:VEVENT
 SUMMARY:Handpan Kora Spirit Ensemble: Weihnachtsedition
 DTSTART;TZID=Europe/Berlin:20261212T213000
 DTEND;TZID=Europe/Berlin:20261212T233000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:handpan-kora-spirit-ensemble-weihnachtsedition-20261212-2030@ifg-platt
  form.de
 DESCRIPTION:Weihnachtlich\, besinnliche Musik vermischt mit dem Repertoire
@@ -1907,7 +1938,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 13.12.2026
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-13-12-2026-20261213-1000@ifg-plat
  tform.de
 DESCRIPTION:Sonntag\, 13.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\n
@@ -1929,7 +1960,7 @@ BEGIN:VEVENT
 SUMMARY:Im Kulturort zu Gast: Maxi Grabmaier
 DTSTART;TZID=Europe/Berlin:20261213T120000
 DTEND;TZID=Europe/Berlin:20261213T130000
-DTSTAMP:20261130T230013Z
+DTSTAMP:20261201T230012Z
 UID:im-kulturort-zu-gast-maxi-grabmaier-20261213-1100@ifg-plattform.de
 DESCRIPTION:Lese-Matinee: Die gute Stunde\n\nEinlass: 10:30\n\nDer Kulturo
  rt stellt als reines Sponsoringprojekt ausgewählten Künstlern die Räuml
@@ -1954,7 +1985,7 @@ BEGIN:VEVENT
 SUMMARY:Der Bär\, der nicht da war
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261214T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-b-r-der-nicht-da-war-20261213-1500@ifg-plattform.de
 DESCRIPTION:Nach dem Bilderbuch von Oren Lavie und Wolf Erlbruch Deutsch v
  on Harry Rowohlt • Ab 5 Jahren\n\nEs war einmal ein Juckreiz. Je mehr er
@@ -1980,7 +2011,7 @@ BEGIN:VEVENT
 SUMMARY:Öffentliche Führung
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261213T170000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:ffentliche-f-hrung-20261213-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 14:45\n\nDer Umbau der sogenannten Gießereihalle zur
   neuen Heimstätte des Museums für Konkrete Kunst und Design (MKKD) nach 
@@ -2001,7 +2032,7 @@ BEGIN:VEVENT
 SUMMARY:Advent im Arzneipflanzengarten - Eintritt frei!
 DTSTART;TZID=Europe/Berlin:20261213T170000
 DTEND;TZID=Europe/Berlin:20261213T200000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:advent-im-arzneipflanzengarten-eintritt-frei-20261213-1600@ifg-plattfo
  rm.de
 DESCRIPTION:Herzliche Einladung zu unserem stimmungsvollen Adventsnachmitt
@@ -2024,7 +2055,7 @@ BEGIN:VEVENT
 SUMMARY:European Outdoor Film Tour 26I27 - EOFT
 DTSTART;TZID=Europe/Berlin:20261213T190000
 DTEND;TZID=Europe/Berlin:20261213T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:european-outdoor-film-tour-26i27-eoft-20261213-1800@ifg-plattform.de
 DESCRIPTION:Ein Abend mit den besten Abenteuerfilmen\n\nEinlass: 17:30\n\n
  Outdoor- und Abenteuerfilme gemeinsam erleben: Seit 25 Jahren ist die Euro
@@ -2044,7 +2075,7 @@ BEGIN:VEVENT
 SUMMARY:Wer dablost´s
 DTSTART;TZID=Europe/Berlin:20261213T210000
 DTEND;TZID=Europe/Berlin:20261214T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:wer-dablost-s-20261213-2000@ifg-plattform.de
 DESCRIPTION:Der barfüßige Tuba-Professor Andreas M. Hofmeir lädt promin
  ente Gäste aus Kabarett\, Musik\, Kleinkunst oder öffentlichem Leben in 
@@ -2060,7 +2091,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 14.12.2026
 DTSTART;TZID=Europe/Berlin:20261214T110000
 DTEND;TZID=Europe/Berlin:20261214T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-14-12-2026-20261214-1000@ifg-plat
  tform.de
 DESCRIPTION:Montag\, 14.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\nD
@@ -2078,7 +2109,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 15.12.2026
 DTSTART;TZID=Europe/Berlin:20261215T110000
 DTEND;TZID=Europe/Berlin:20261215T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-15-12-2026-20261215-1000@ifg-plat
  tform.de
 DESCRIPTION:Dienstag\, 15.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\
@@ -2092,10 +2123,31 @@ LOCATION:Theaterplatz\, Theaterplatz\, 85049 Ingolstadt
 X-SCORE:19
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsbaum-Schmück-Aktion mit Live-Musik
+DTSTART;TZID=Europe/Berlin:20261215T170000
+DTEND;TZID=Europe/Berlin:20261215T190000
+DTSTAMP:20261201T230008Z
+UID:weihnachtsbaum-schm-ck-aktion-mit-live-musik-20261215-1600@ifg-plattfo
+ rm.de
+DESCRIPTION:Weihnachtsbaum-Schmück-Aktion mit Live-Musik\n\nWeihnachtsbau
+ m-Schmück-Aktion mit Live-Musik\n\nWas als viraler Aufruf auf Instagram b
+ egann\, wird jetzt festliche Realität! \n\nDer Creator „lukasmakesconte
+ nt" hat Innenstadt-Lokale dazu aufgerufen\, sich für eine gemeinsame\nWei
+ hnachtsbaum-Schmück-Aktion zu bewerben – und wir sind mit dem kiss the 
+ kiesch als\neines von mittlerweile mehreren teilnehmenden Lokalen offiziel
+ l dabei!\n\nKommt vorbei\, wenn wir gemeinsam den Weihnachtsbaum schmücke
+ n und die Innenstadt\nin festlichen Glanz tauchen.\n\nFür die perfekte Vo
+ rweihnachtsstimmung ist gesorgt: \nNeben wärmenden Heißgetränken erwart
+ et euch auch stimmungsvolle Live-Musik.\n\nFeiert mit uns diese besondere 
+ Community-Aktion und stimmt euch gemütlich auf die\nWeihnachtszeit ein!
+LOCATION:kiss the kiesch\, Pfarrgasse 8\, 85049 Ingolstadt
+X-SCORE:16
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 16.12 2026
 DTSTART;TZID=Europe/Berlin:20261216T110000
 DTEND;TZID=Europe/Berlin:20261216T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-16-12-2026-20261216-1000@ifg-plat
  tform.de
 DESCRIPTION:Mittwoch\, 16.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\
@@ -2112,7 +2164,7 @@ BEGIN:VEVENT
 SUMMARY:5 KI-Tools für Ihren Alltag
 DTSTART;TZID=Europe/Berlin:20261216T180000
 DTEND;TZID=Europe/Berlin:20261216T193000
-DTSTAMP:20261130T230010Z
+DTSTAMP:20261201T230009Z
 UID:5-ki-tools-f-r-ihren-alltag-20261216-1700@ifg-plattform.de
 DESCRIPTION:Die Schulung „5 KI-Tools für Ihren Alltag“ zeigt Ihnen di
  e aktuellsten Tools\, die sowohl Ihren privaten als auch Ihren beruflichen
@@ -2148,7 +2200,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 17.12.2026
 DTSTART;TZID=Europe/Berlin:20261217T110000
 DTEND;TZID=Europe/Berlin:20261217T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-17-12-2026-20261217-1000@ifg-plat
  tform.de
 DESCRIPTION:Donnerstag\, 17.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uh
@@ -2171,7 +2223,7 @@ BEGIN:VEVENT
 SUMMARY:Stephan Bauer
 DTSTART;TZID=Europe/Berlin:20261217T210000
 DTEND;TZID=Europe/Berlin:20261218T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:stephan-bauer-20261217-2000@ifg-plattform.de
 DESCRIPTION:Weihnachten fällt aus! Josef gesteht alles!\n\nEinlass: 19:00
  \n\nKabarett und Comedy auf höchstem Niveau Alle Jahre wieder kommt das C
@@ -2200,7 +2252,7 @@ BEGIN:VEVENT
 SUMMARY:145. JAM Session der Jazzfreunde Ingolstadt e. V.
 DTSTART;TZID=Europe/Berlin:20261217T210000
 DTEND;TZID=Europe/Berlin:20261218T000000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:145-jam-session-der-jazzfreunde-ingolstadt-e-v-20261217-2000@ifg-platt
  form.de
 DESCRIPTION:Eintritt frei\n\nEinlass: 19:00\n\nDie Jazzfreunde Ingolstadt 
@@ -2244,10 +2296,28 @@ LOCATION:KAP94\, Jahnstraße 1a\, 85049 Ingolstadt
 X-SCORE:21
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Quiz the kiesch - Weihnachtsspecial
+DTSTART;TZID=Europe/Berlin:20261217T210000
+DTEND;TZID=Europe/Berlin:20261218T000000
+DTSTAMP:20261201T230008Z
+UID:quiz-the-kiesch-weihnachtsspecial-20261217-2000@ifg-plattform.de
+DESCRIPTION:mit Tom Sandmair\n\nEinlass: 19:00\n\nRätselfreunde aufgepass
+ t! \n\nTom Sandmair lädt zur elften Ausgabe von „Quiz the kiesch“ ein
+  – und passend zur Jahreszeit wird es diesmal ein festliches Weihnachts-
+ Special.\n\nWeil die Nachfrage so riesig ist\, habt ihr gleich zweimal die
+  Chance\, euer Wissen unter Beweis zu stellen: \n\nNeben dem regulären Te
+ rmin am Donnerstag\, den 17. Dezember\, gibt es am Freitag\, den 18. Dezem
+ ber\, eine Zusatzveranstaltung!\n\nTrommelt euer Team zusammen\, sichert e
+ uch schnell eure Plätze und freut euch auf einen spannenden\, humorvollen
+  und weihnachtlichen Quiz-Abend im „kiss the kiesch“.
+LOCATION:kiss the kiesch\, Pfarrgasse 8\, 85049 Ingolstadt
+X-SCORE:12
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 18.12.2026
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-18-12-2026-20261218-1000@ifg-plat
  tform.de
 DESCRIPTION:Freitag\, 18.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00 Uhr\n
@@ -2267,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:Ingolstädter Weihnachtscircus
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T183000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:ingolst-dter-weihnachtscircus-20261218-1500@ifg-plattform.de
 RRULE:FREQ=DAILY;UNTIL=20270110T225959Z;INTERVAL=1
 DESCRIPTION:Das Weihnachts-Highlight für die ganze Familie\n\nEinlass: 14
@@ -2283,7 +2353,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-immersive-lichtshow-20261218-1800@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 17:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -2308,7 +2378,7 @@ BEGIN:VEVENT
 SUMMARY:Nachts im Stadtmuseum
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T211500
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:nachts-im-stadtmuseum-20261218-1900@ifg-plattform.de
 DESCRIPTION:Wenn im Stadtmuseum abends die Lichter ausgehen\, wird Lokalge
  schichte lebendig. Im Schein der Taschenlampe können die Besucher dann ei
@@ -2342,7 +2412,7 @@ BEGIN:VEVENT
 SUMMARY:WIR4
 DTSTART;TZID=Europe/Berlin:20261218T210000
 DTEND;TZID=Europe/Berlin:20261219T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:wir4-20261218-2000@ifg-plattform.de
 DESCRIPTION:Die Original Austria 3 Band auf Jubiläumstour\n\nEinlass: 19:
  00\n\nHarry Stampfer - Harald Fendrich - Ulli Bäer - Gary Lux  \n\nDas Be
@@ -2376,7 +2446,7 @@ BEGIN:VEVENT
 SUMMARY:Nachts im Stadtmuseum
 DTSTART;TZID=Europe/Berlin:20261218T213000
 DTEND;TZID=Europe/Berlin:20261218T224500
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:nachts-im-stadtmuseum-20261218-2030@ifg-plattform.de
 DESCRIPTION:Wenn im Stadtmuseum abends die Lichter ausgehen\, wird Lokalge
  schichte lebendig. Im Schein der Taschenlampe können die Besucher dann ei
@@ -2410,7 +2480,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 19.12.2026
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-19-12-2026-20261219-1000@ifg-plat
  tform.de
 DESCRIPTION:Samstag\, 19.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00 Uhr\n
@@ -2431,7 +2501,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Classic Ballet - der Nussknacker
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:grand-classic-ballet-der-nussknacker-20261219-1500@ifg-plattform.de
 DESCRIPTION:die traditionelle Wintertournee\n\nEinlass: 14:00\n\nErleben S
  ie zur schönsten Zeit des Jahres die Magie des klassischen Balletts: Das 
@@ -2458,7 +2528,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS Live – David Kirschsieper
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T193000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-live-david-kirschsieper-20261219-1800@ifg-plattform.de
 DESCRIPTION:Lichtkunst trifft monumentale Orgel-Improvisation\n\nEinlass: 
  17:45\n\nErleben Sie die 360-Grad-Lichtshow EXCELSIS in einer exklusiven S
@@ -2477,7 +2547,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20261219T203000
 DTEND;TZID=Europe/Berlin:20261220T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:tod-eines-handlungsreisenden-20261219-1930@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -2507,7 +2577,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Classic Ballet - Schwanensee
 DTSTART;TZID=Europe/Berlin:20261219T210000
 DTEND;TZID=Europe/Berlin:20261219T230000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:grand-classic-ballet-schwanensee-20261219-2000@ifg-plattform.de
 DESCRIPTION:die traditionelle Wintertournee\n\nEinlass: 19:00\n\nEin Meist
  erwerk voller Anmut\, Leidenschaft und zeitloser Schönheit: Das Grand Cla
@@ -2537,7 +2607,7 @@ BEGIN:VEVENT
 SUMMARY:A Tribute to Lemmy feat. The Hellraizörs
 DTSTART;TZID=Europe/Berlin:20261219T210000
 DTEND;TZID=Europe/Berlin:20261220T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:a-tribute-to-lemmy-feat-the-hellraiz-rs-20261219-2000@ifg-plattform.de
 DESCRIPTION:+ Why Horse Why &amp\; Juli and the Fuzzy Bears\n\nEinlass: 19
  :00\n\nDer Lemmy-Kilmister-Tribute 2026 - das R&amp\;R event der Region zw
@@ -2553,7 +2623,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 20.12.2026
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-20-12-2026-20261220-1000@ifg-plat
  tform.de
 DESCRIPTION:Sonntag\, 20.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\n
@@ -2574,7 +2644,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Classic Ballet - der Nussknacker
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T170000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:grand-classic-ballet-der-nussknacker-20261220-1400@ifg-plattform.de
 DESCRIPTION:die traditionelle Wintertournee\n\nEinlass: 13:00\n\nErleben S
  ie zur schönsten Zeit des Jahres die Magie des klassischen Balletts: Das 
@@ -2601,7 +2671,7 @@ BEGIN:VEVENT
 SUMMARY:EXCELSIS  | Immersive Lichtshow
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T173000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:excelsis-immersive-lichtshow-20261220-1600@ifg-plattform.de
 DESCRIPTION:Das Winter-Highlight in Ingolstadt\n\nEinlass: 15:45\n\nEXCELS
  IS – Eine Reise durch Licht und Klang\n\nGotische Architektur trifft auf
@@ -2626,7 +2696,7 @@ BEGIN:VEVENT
 SUMMARY:LAUDATE DOMINUM - MATTHÄUS KLINGT
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:laudate-dominum-matth-us-klingt-20261220-1700@ifg-plattform.de
 DESCRIPTION:Georg Philipp Telemann:  Kantate „Machet die Tore weit“  T
  VWV 1 :1074\n\nEinlass: 16:00\n\nTelemanns festliche Adventskantate entfal
@@ -2642,7 +2712,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Classic Ballet - Schwanensee
 DTSTART;TZID=Europe/Berlin:20261220T190000
 DTEND;TZID=Europe/Berlin:20261220T210000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:grand-classic-ballet-schwanensee-20261220-1800@ifg-plattform.de
 DESCRIPTION:die traditionelle Wintertournee\n\nEinlass: 17:00\n\nEin Meist
  erwerk voller Anmut\, Leidenschaft und zeitloser Schönheit: Das Grand Cla
@@ -2672,7 +2742,7 @@ BEGIN:VEVENT
 SUMMARY:Orchestra Mondo: Zauberhafte Weihnachtsreise
 DTSTART;TZID=Europe/Berlin:20261220T193000
 DTEND;TZID=Europe/Berlin:20261220T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:orchestra-mondo-zauberhafte-weihnachtsreise-20261220-1830@ifg-plattfor
  m.de
 DESCRIPTION:Wenn Klänge aus aller Welt Weihnachten nach Hause bringen\n\n
@@ -2694,7 +2764,7 @@ BEGIN:VEVENT
 SUMMARY:Django Asül
 DTSTART;TZID=Europe/Berlin:20261220T200000
 DTEND;TZID=Europe/Berlin:20261221T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:django-as-l-20261220-1900@ifg-plattform.de
 DESCRIPTION:Rückspiegel 2026\n\nEinlass: 18:00\n\nWer 2026 auf Langweile
   hoffte\, wurde schnell schwer enttäuscht. Und wer dachte\, dass es nach 
@@ -2723,7 +2793,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20261220T200000
 DTEND;TZID=Europe/Berlin:20261221T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:tod-eines-handlungsreisenden-20261220-1900@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -2753,7 +2823,7 @@ BEGIN:VEVENT
 SUMMARY:EISGALA powered by BÜCHL
 DTSTART;TZID=Europe/Berlin:20261220T200000
 DTEND;TZID=Europe/Berlin:20261221T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:eisgala-powered-by-b-chl-20261220-1900@ifg-plattform.de
 DESCRIPTION:Weltklasse Eiskunstlauf und Livemusik\n\nEinlass: 18:00\n\nAll
  e Info´s zur Veranstaltung finden Sie unter https://www.saturn-arena.de/e
@@ -2765,7 +2835,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 21.12.2026
 DTSTART;TZID=Europe/Berlin:20261221T110000
 DTEND;TZID=Europe/Berlin:20261221T210000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-21-12-2026-20261221-1000@ifg-plat
  tform.de
 DESCRIPTION:Montag\, 21.12.2026\n\n\nÖffnungszeiten: 10:00 - 20:00 Uhr\nD
@@ -2782,7 +2852,7 @@ BEGIN:VEVENT
 SUMMARY:Christkindlmarkt Ingolstadt - Programm 22.12.2026
 DTSTART;TZID=Europe/Berlin:20261222T110000
 DTEND;TZID=Europe/Berlin:20261222T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:christkindlmarkt-ingolstadt-programm-22-12-2026-20261222-1000@ifg-plat
  tform.de
 DESCRIPTION:Dienstag\, 22.12.2026\n\n\nÖffnungszeiten: 10:00 - 21:00 Uhr\
@@ -2796,7 +2866,7 @@ BEGIN:VEVENT
 SUMMARY:Romanberatung im Herzogskasten
 DTSTART;TZID=Europe/Berlin:20261222T150000
 DTEND;TZID=Europe/Berlin:20261222T190000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:romanberatung-im-herzogskasten-20261222-1400@ifg-plattform.de
 DESCRIPTION:Einlass: 10:00\n\nDie Stadtbücherei Ingolstadt erweitert ihr 
  Serviceangebot für Romanleserinnen und Romanleser: In der Romanetage der 
@@ -2821,10 +2891,32 @@ LOCATION:Stadtbücherei im Herzogskasten\, Hallstraße 2-4\, 85049 Ingolst
 X-SCORE:15
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lasst uns froh und lyrisch sein - Weihnachtslesung des Poesieteams
+DTSTART;TZID=Europe/Berlin:20261222T200000
+DTEND;TZID=Europe/Berlin:20261222T230000
+DTSTAMP:20261201T230008Z
+UID:lasst-uns-froh-und-lyrisch-sein-weihnachtslesung-des-poesieteams-20261
+ 222-1900@ifg-plattform.de
+DESCRIPTION:Lasst uns froh und lyrisch sein - Weihnachtslesung des Poesiet
+ eams\n\nEinlass: 18:00\n\nKeine Angst\, ein süßliches Adventssingen wird
+  nicht geboten\, auch wenn es zwei Tage vor dem Fest ist. \n\nVielmehr erw
+ artet das Publikum ein spannender und immer aufregender Mix aus selbst ver
+ fassten Gedichten und Musik in allen Farben und Formen\, voll mit junger E
+ nergie - die Weihnachtsbotschaft mal anders.\n\nBis heute ist das Katharin
+ en-Gymnasium die Basis des vielseitigen Poesieteams\, das in den vergangen
+ en Jahren über 50 Auftritte in der Region hatte und bisher elf Gedichtbä
+ nde veröffentlicht hat.\n\nDer Dichter-Club reicht aber weit über die Sc
+ hule hinaus und ist mittlerweile auch als gemeinnütziger Verein organisie
+ rt. Gründer und Leiter der Gruppe ist Michael Ernest\, Deutschlehrer und 
+ selbst Lyriker.
+LOCATION:kiss the kiesch\, Pfarrgasse 8\, 85049 Ingolstadt
+X-SCORE:12
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Christma Carol
 DTSTART;TZID=Europe/Berlin:20261223T180000
 DTEND;TZID=Europe/Berlin:20261224T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:a-christma-carol-20261223-1700@ifg-plattform.de
 DESCRIPTION:nach Charles Dickens in leicht verständlicher englischer Spra
  che\n\nDas Warten aufs Christkind wird in Ingolstadt traditionellerweise v
@@ -2845,7 +2937,7 @@ SUMMARY:Winterzauber: Ballett-Geschichten im Kerzenschein mit live Kammero
  rchester
 DTSTART;TZID=Europe/Berlin:20261223T200000
 DTEND;TZID=Europe/Berlin:20261223T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:winterzauber-ballett-geschichten-im-kerzenschein-mit-live-kammerorches
  ter-20261223-1900@ifg-plattform.de
 DESCRIPTION:Winterzauber\, der nur einmal im Jahr erlebbar ist\n\nEinlass:
@@ -2899,7 +2991,7 @@ BEGIN:VEVENT
 SUMMARY:Heiligabend in Gemeinschaft feiern
 DTSTART;TZID=Europe/Berlin:20261224T173000
 DTEND;TZID=Europe/Berlin:20261224T213000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:heiligabend-in-gemeinschaft-feiern-20261224-1630@ifg-plattform.de
 DESCRIPTION:Es ist ein großartiges ökumenisches Projekt\, das heuer bere
  its zum dritten Mal in der "Halle Neun" stattfinden wird: "Heiligabend in 
@@ -2934,7 +3026,7 @@ BEGIN:VEVENT
 SUMMARY:Größte Singleparty der Region
 DTSTART;TZID=Europe/Berlin:20261225T220000
 DTEND;TZID=Europe/Berlin:20261226T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:gr-te-singleparty-der-region-20261225-2100@ifg-plattform.de
 DESCRIPTION:Herbst/Winter 2026\n\nEinlass: 21:00\n\nEs ist wieder soweit: 
  Die größte SINGLE PARTY der Region macht Station in Ingolstadt\, am 1. W
@@ -2958,7 +3050,7 @@ BEGIN:VEVENT
 SUMMARY:BACH TOTAL (2)
 DTSTART;TZID=Europe/Berlin:20261226T190000
 DTEND;TZID=Europe/Berlin:20261226T200000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:bach-total-2-20261226-1800@ifg-plattform.de
 DESCRIPTION:Das gesamte Orgelwerk Johann Sebastian  Bachs in 16 Konzerten 
  (02/16)\n\nEinlass: 17:00\n\nOliver Scheffels interpretiert in 16 Konzerte
@@ -2972,7 +3064,7 @@ BEGIN:VEVENT
 SUMMARY:Kuschelparty Ingolstadt Weihnachten
 DTSTART;TZID=Europe/Berlin:20261226T190000
 DTEND;TZID=Europe/Berlin:20261226T230000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:kuschelparty-ingolstadt-weihnachten-20261226-1800@ifg-plattform.de
 DESCRIPTION:Geborgenheit\, Wärme\, Begegnung\, Nähe spüren\, Grenzen ac
  hten\, Vertrauen\, Entspannung\, Regeneration - ein Ort für dich.\n\nEinl
@@ -2997,7 +3089,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20261227T193000
 DTEND;TZID=Europe/Berlin:20261228T000000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20261227-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -3019,7 +3111,7 @@ BEGIN:VEVENT
 SUMMARY:Das kleine Gespenst
 DTSTART;TZID=Europe/Berlin:20261228T160000
 DTEND;TZID=Europe/Berlin:20261229T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:das-kleine-gespenst-20261228-1500@ifg-plattform.de
 DESCRIPTION:von Otfried Preußler • ab 3 Jahren\n\nJede Nacht\, punktgen
  au zur Geisterstunde\, erwacht das kleine Gespenst. Fröhlich flitzt es du
@@ -3049,7 +3141,7 @@ BEGIN:VEVENT
 SUMMARY:Blue Skies
 DTSTART;TZID=Europe/Berlin:20261229T203000
 DTEND;TZID=Europe/Berlin:20261230T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:blue-skies-20261229-1930@ifg-plattform.de
 DESCRIPTION:basierend auf dem Roman „Blue Skies“ von T. Coraghessan Bo
  yle\n\nIn Kalifornien lässt die Hitze regelmäßig alles in Flammen auf g
@@ -3079,7 +3171,7 @@ BEGIN:VEVENT
 SUMMARY:Blue Skies
 DTSTART;TZID=Europe/Berlin:20261230T203000
 DTEND;TZID=Europe/Berlin:20261231T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:blue-skies-20261230-1930@ifg-plattform.de
 DESCRIPTION:basierend auf dem Roman „Blue Skies“ von T. Coraghessan Bo
  yle\n\nIn Kalifornien lässt die Hitze regelmäßig alles in Flammen auf g
@@ -3109,7 +3201,7 @@ BEGIN:VEVENT
 SUMMARY:Silvesterkonzert der Berliner Philharmoniker live im Kino
 DTSTART;TZID=Europe/Berlin:20261231T180000
 DTEND;TZID=Europe/Berlin:20261231T200000
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230008Z
 UID:silvesterkonzert-der-berliner-philharmoniker-live-im-kino-20261231-170
  0@ifg-plattform.de
 DESCRIPTION:Silvesterkonzert der Berliner Philharmoniker live im Kino: ein
@@ -3139,7 +3231,7 @@ BEGIN:VEVENT
 SUMMARY:Silvester. Exklusiv.
 DTSTART;TZID=Europe/Berlin:20261231T193000
 DTEND;TZID=Europe/Berlin:20270101T005900
-DTSTAMP:20261130T230010Z
+DTSTAMP:20261201T230010Z
 UID:silvester-exklusiv-20261231-1830@ifg-plattform.de
 DESCRIPTION:Der perfekte kulinarische Abschluss für das Jahr 2026.\n\nErl
  eben Sie unser einzigartiges 7-Gänge-Menü mit Eleganz\, Texturspiel und 
@@ -3159,7 +3251,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20261231T200000
 DTEND;TZID=Europe/Berlin:20270101T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20261231-1900@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -3187,7 +3279,7 @@ BEGIN:VEVENT
 SUMMARY:Traumfabrik: KALEIDOSKOPIA Tour
 DTSTART;TZID=Europe/Berlin:20270102T170000
 DTEND;TZID=Europe/Berlin:20270102T191500
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:traumfabrik-kaleidoskopia-tour-20270102-1600@ifg-plattform.de
 DESCRIPTION:Traumfabrik – das Showtheater der Phantasie: KALEIDOSKOPIA T
  our Dez 2026 – Feb 2027\n\nDie neue Show der Traumfabrik erschafft ein w
@@ -3218,7 +3310,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270102T203000
 DTEND;TZID=Europe/Berlin:20270103T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20270102-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -3246,7 +3338,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270103T150000
 DTEND;TZID=Europe/Berlin:20270104T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20270103-1400@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -3274,7 +3366,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270104T203000
 DTEND;TZID=Europe/Berlin:20270105T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20270104-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -3302,7 +3394,7 @@ BEGIN:VEVENT
 SUMMARY:Mamma Mia Party
 DTSTART;TZID=Europe/Berlin:20270105T210000
 DTEND;TZID=Europe/Berlin:20270106T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:mamma-mia-party-20270105-2000@ifg-plattform.de
 DESCRIPTION:Das Musical als Party\n\nEinlass: 20:00\n\nTauche ein in eine 
  unvergessliche Reise\, wenn die Mamma Mia Party auf ihrer großen Deutschl
@@ -3331,7 +3423,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270107T203000
 DTEND;TZID=Europe/Berlin:20270108T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:tod-eines-handlungsreisenden-20270107-1930@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -3361,7 +3453,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270108T210000
 DTEND;TZID=Europe/Berlin:20270109T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270108-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3393,7 +3485,7 @@ BEGIN:VEVENT
 SUMMARY:Eröffnungsball
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270110T005900
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:er-ffnungsball-20270109-1900@ifg-plattform.de
 DESCRIPTION:zur Faschings-Saison 2027 der VFG Gerolfing\n\nEinlass: 18:00\
  n\nLivemusik mit der Partyband Dissplay
@@ -3404,7 +3496,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270109T203000
 DTEND;TZID=Europe/Berlin:20270110T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:tod-eines-handlungsreisenden-20270109-1930@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -3434,7 +3526,7 @@ BEGIN:VEVENT
 SUMMARY:Krönungsball
 DTSTART;TZID=Europe/Berlin:20270109T210000
 DTEND;TZID=Europe/Berlin:20270110T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:kr-nungsball-20270109-2000@ifg-plattform.de
 DESCRIPTION:Ein letztes Mal im Stadttheater!\n\nEinlass: 19:00\n\nAm 09.01
  .2027 ist es wieder so weit: Unser traditioneller Krönungsball steht vor 
@@ -3454,7 +3546,7 @@ BEGIN:VEVENT
 SUMMARY:Family Magic Show mit Sven Catello
 DTSTART;TZID=Europe/Berlin:20270110T120000
 DTEND;TZID=Europe/Berlin:20270110T130000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:family-magic-show-mit-sven-catello-20270110-1100@ifg-plattform.de
 DESCRIPTION:Eine Veranstaltung für die ganze Familie\n\nEinlass: 10:45\n\
  nFamily Magic Show - \nSven Catello lädt zur Zaubershow.\n\nEingeladen si
@@ -3483,7 +3575,7 @@ BEGIN:VEVENT
 SUMMARY:Family Magic Show mit Sven Catello
 DTSTART;TZID=Europe/Berlin:20270110T150000
 DTEND;TZID=Europe/Berlin:20270110T160000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:family-magic-show-mit-sven-catello-20270110-1400@ifg-plattform.de
 DESCRIPTION:Eine Veranstaltung für die ganze Familie\n\nEinlass: 13:45\n\
  nFamily Magic Show - \nSven Catello lädt zur Zaubershow.\n\nEingeladen si
@@ -3512,7 +3604,7 @@ BEGIN:VEVENT
 SUMMARY:Öffentliche Führung
 DTSTART;TZID=Europe/Berlin:20270110T160000
 DTEND;TZID=Europe/Berlin:20270110T170000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:ffentliche-f-hrung-20270110-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 14:45\n\nDer Umbau der sogenannten Gießereihalle zur
   neuen Heimstätte des Museums für Konkrete Kunst und Design (MKKD) nach 
@@ -3533,7 +3625,7 @@ BEGIN:VEVENT
 SUMMARY:Family Magic Show mit Sven Catello
 DTSTART;TZID=Europe/Berlin:20270110T170000
 DTEND;TZID=Europe/Berlin:20270110T180000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:family-magic-show-mit-sven-catello-20270110-1600@ifg-plattform.de
 DESCRIPTION:Eine Veranstaltung für die ganze Familie\n\nEinlass: 15:45\n\
  nFamily Magic Show - \nSven Catello lädt zur Zaubershow.\n\nEingeladen si
@@ -3562,7 +3654,7 @@ BEGIN:VEVENT
 SUMMARY:Best of Musicals
 DTSTART;TZID=Europe/Berlin:20270110T200000
 DTEND;TZID=Europe/Berlin:20270110T223000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:best-of-musicals-20270110-1900@ifg-plattform.de
 DESCRIPTION:DAS ORIGINAL\, IMMER WIEDER NEU!\n\nEinlass: 18:00\n\nINGOLSTA
  DT DARF SICH FREUEN: Am Sonntag\, den 10. Januar 2027\, wird das Stadtthea
@@ -3592,7 +3684,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270110T200000
 DTEND;TZID=Europe/Berlin:20270111T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:tod-eines-handlungsreisenden-20270110-1900@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -3622,7 +3714,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270110T210000
 DTEND;TZID=Europe/Berlin:20270111T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270110-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3654,7 +3746,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270111T210000
 DTEND;TZID=Europe/Berlin:20270112T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270111-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3686,7 +3778,7 @@ BEGIN:VEVENT
 SUMMARY:Impro ausprobieren – 5x eintauchen!
 DTSTART;TZID=Europe/Berlin:20270112T193000
 DTEND;TZID=Europe/Berlin:20270112T223000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:impro-ausprobieren-5x-eintauchen-20270112-1930@ifg-plattform.de
 RRULE:FREQ=WEEKLY;UNTIL=20270216T225959Z;INTERVAL=1;BYDAY=TU
 DESCRIPTION:Fünf Einheiten zum Kennenlernen des Improvisationstheaters: s
@@ -3701,7 +3793,7 @@ BEGIN:VEVENT
 SUMMARY:Les Nuits Barbares
 DTSTART;TZID=Europe/Berlin:20270112T210000
 DTEND;TZID=Europe/Berlin:20270112T233000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:les-nuits-barbares-20270112-2000@ifg-plattform.de
 DESCRIPTION:Ballet\n\nEinlass: 19:40\n\n„This is a story about a path\, 
  it's always about a path....“ (Hervé Koubi)\n\nFünf Jahre Leben zwisch
@@ -3722,7 +3814,7 @@ BEGIN:VEVENT
 SUMMARY:Regensburger Blechtett
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270115T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:regensburger-blechtett-20270114-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nAm 17.12. lädt das Regensburger Blechtett u
  m 19 Uhr zur  Soirée am Donnerstag ein. Die fünf Blechbläser (Trompeten
@@ -3741,7 +3833,7 @@ BEGIN:VEVENT
 SUMMARY:Wien - Tradition und Aufbruch in der Musik
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270115T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:wien-tradition-und-aufbruch-in-der-musik-20270114-1900@ifg-plattform.d
  e
 DESCRIPTION:Einlass: 18:30\n\nBesetzung: \n\nIrene Wetzler- Mittmann/Gesan
@@ -3762,7 +3854,7 @@ BEGIN:VEVENT
 SUMMARY:5. Abonnementkonzert
 DTSTART;TZID=Europe/Berlin:20270114T210000
 DTEND;TZID=Europe/Berlin:20270115T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:5-abonnementkonzert-20270114-2000@ifg-plattform.de
 DESCRIPTION:Hayoung Choi: Violoncello -     Jascha von der Goltz: Leitung\
  n\n„Selbst im Orchester gespielt zu haben\, das eröffnet Verständnis f
@@ -3780,7 +3872,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine
 DTSTART;TZID=Europe/Berlin:20270115T190000
 DTEND;TZID=Europe/Berlin:20270116T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230009Z
 UID:stadtkantine-20270115-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -3800,7 +3892,7 @@ BEGIN:VEVENT
 SUMMARY:CuriOOOOus!
 DTSTART;TZID=Europe/Berlin:20270116T170000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:curioooous-20270116-1600@ifg-plattform.de
 DESCRIPTION:Eine Relaxed Performance von Ceren Oran &amp\; Moving Borders 
  • ab 3 Jahren\n\nWas passiert\, wenn wir etwas Neuem und Unbekanntem beg
@@ -3835,7 +3927,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20270116T193000
 DTEND;TZID=Europe/Berlin:20270117T000000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20270116-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -3857,7 +3949,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270116T203000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20270116-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -3885,7 +3977,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270116T210000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270116-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3917,7 +4009,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz und Literatur
 DTSTART;TZID=Europe/Berlin:20270117T120000
 DTEND;TZID=Europe/Berlin:20270118T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:jazz-und-literatur-20270117-1100@ifg-plattform.de
 DESCRIPTION:In Kooperation mit den Jazzfreunden Ingolstadt\n\nAuch im Janu
  ar freuen wir uns auf eine neue Ausgabe von „Jazz und Literatur“ in Ko
@@ -3938,7 +4030,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz &amp\; Literatur 01-27
 DTSTART;TZID=Europe/Berlin:20270117T120000
 DTEND;TZID=Europe/Berlin:20270117T133000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:jazz-amp-literatur-01-27-20270117-1100@ifg-plattform.de
 DESCRIPTION:„Schlafen“\,  • Ein philosophischer Streifzug durch die 
  Nacht und eine persönliche Erkundung der Schlaflosigkeit.\n\nEinlass: 10:
@@ -3982,7 +4074,7 @@ BEGIN:VEVENT
 SUMMARY:CuriOOOOus!
 DTSTART;TZID=Europe/Berlin:20270117T170000
 DTEND;TZID=Europe/Berlin:20270118T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:curioooous-20270117-1600@ifg-plattform.de
 DESCRIPTION:Eine Relaxed Performance von Ceren Oran &amp\; Moving Borders 
  • ab 3 Jahren\n\nWas passiert\, wenn wir etwas Neuem und Unbekanntem beg
@@ -4017,7 +4109,7 @@ BEGIN:VEVENT
 SUMMARY:FASSzination: Das bayrische Magic Dinner
 DTSTART;TZID=Europe/Berlin:20270117T190000
 DTEND;TZID=Europe/Berlin:20270117T220000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:fasszination-das-bayrische-magic-dinner-20270117-1800@ifg-plattform.de
 DESCRIPTION:mit Florian Otto\n\nEinlass: 17:00\n\nEin Abend voller Magie &
  amp\; Humor: Eine kulinarische Reise in die Welt der weißblauen Zauberkun
@@ -4035,7 +4127,7 @@ BEGIN:VEVENT
 SUMMARY:Field Commander C. - The Songs of Leonard Cohen
 DTSTART;TZID=Europe/Berlin:20270117T190000
 DTEND;TZID=Europe/Berlin:20270118T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:field-commander-c-the-songs-of-leonard-cohen-20270117-1800@ifg-plattfo
  rm.de
 DESCRIPTION:Early Works - Die Abschiedstour\n\nEinlass: 17:00\n\nField Com
@@ -4059,7 +4151,7 @@ BEGIN:VEVENT
 SUMMARY:Dancing Dreams - Klassik meets Tango
 DTSTART;TZID=Europe/Berlin:20270117T200000
 DTEND;TZID=Europe/Berlin:20270117T230000
-DTSTAMP:20261130T230010Z
+DTSTAMP:20261201T230010Z
 UID:dancing-dreams-klassik-meets-tango-20270117-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nDie Veranstaltung verbindet internationale K
  ünstlerinnen und Künstler mit einer besonderen Beziehung zu Neuburg: Der
@@ -4083,7 +4175,7 @@ BEGIN:VEVENT
 SUMMARY:Gräfin Mariza
 DTSTART;TZID=Europe/Berlin:20270118T210000
 DTEND;TZID=Europe/Berlin:20270118T233000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:gr-fin-mariza-20270118-2000@ifg-plattform.de
 DESCRIPTION:Operette\n\nEinlass: 19:40\n\nWir freuen uns auf die große Ne
  uinszenierung der Gräfin Mariza\, Kálmáns musikalischem Feuerwerk in ö
@@ -4115,7 +4207,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270118T210000
 DTEND;TZID=Europe/Berlin:20270119T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270118-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -4147,7 +4239,7 @@ BEGIN:VEVENT
 SUMMARY:ROLAND JANKOWSKY
 DTSTART;TZID=Europe/Berlin:20270119T210000
 DTEND;TZID=Europe/Berlin:20270120T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:roland-jankowsky-20270119-2000@ifg-plattform.de
 DESCRIPTION:WENN OVERBECK KOMMT …\n\nEinlass: 19:00\n\nRoland Jankowsky 
  kennen die meisten als den etwas sonderbaren Kommissar Overbeck aus der Ku
@@ -4174,7 +4266,7 @@ BEGIN:VEVENT
 SUMMARY:BVMW Jahresempfang 2027 powered by Audi Event Solutions
 DTSTART;TZID=Europe/Berlin:20270121T190000
 DTEND;TZID=Europe/Berlin:20270122T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:bvmw-jahresempfang-2027-powered-by-audi-event-solutions-20270121-1800@
  ifg-plattform.de
 DESCRIPTION:Antrieb 2027 - in Führung gehen\n\nWie bleibt mein Unternehme
@@ -4201,7 +4293,7 @@ BEGIN:VEVENT
 SUMMARY:DER NUSSKNACKER
 DTSTART;TZID=Europe/Berlin:20270121T200000
 DTEND;TZID=Europe/Berlin:20270121T220000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-nussknacker-20270121-1900@ifg-plattform.de
 DESCRIPTION:Classico Ballet Napoli - Klassisches Ballett\n\nEinlass: 18:00
  \n\nDER NUSSKNACKER \n\nBallett in 2 Akten Musik von P. I. Tschaikowsky\nN
@@ -4226,7 +4318,7 @@ SUMMARY:PROJECT FIVE - GITARRE &amp\; STREICHQUARTETT - Zwischen Sturm und
   Stille
 DTSTART;TZID=Europe/Berlin:20270121T200000
 DTEND;TZID=Europe/Berlin:20270122T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:project-five-gitarre-amp-streichquartett-zwischen-sturm-und-stille-202
  70121-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nZwischen Sturm und Stille\n\n\nVon barocker 
@@ -4254,7 +4346,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270121T203000
 DTEND;TZID=Europe/Berlin:20270122T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20270121-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -4282,7 +4374,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine
 DTSTART;TZID=Europe/Berlin:20270122T190000
 DTEND;TZID=Europe/Berlin:20270123T005900
-DTSTAMP:20261130T230009Z
+DTSTAMP:20261201T230009Z
 UID:stadtkantine-20270122-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -4302,7 +4394,7 @@ BEGIN:VEVENT
 SUMMARY:Joe Bausch _ Live in Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270122T210000
 DTEND;TZID=Europe/Berlin:20270122T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:joe-bausch-live-in-ingolstadt-20270122-2000@ifg-plattform.de
 DESCRIPTION:Arzt\, Kriminalexperte\, Schauspieler &amp\; Tatort-Star über
   die Geheimnisse des Verbrechens.\n\nEinlass: 19:00\n\nKriminologie pur: D
@@ -4333,7 +4425,7 @@ BEGIN:VEVENT
 SUMMARY:Teenieparty - Save the Date
 DTSTART;TZID=Europe/Berlin:20270123T190000
 DTEND;TZID=Europe/Berlin:20270123T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:teenieparty-save-the-date-20270123-1800@ifg-plattform.de
 DESCRIPTION:Einlass: 17:30\n\nDu bist zwischen 10 und 15 Jahren? Dann sei 
  dabei und feiere die coolste Party in der elternfreien Zone!
@@ -4344,7 +4436,7 @@ BEGIN:VEVENT
 SUMMARY:Banff Centre Mountain Film Festival World Tour 2027
 DTSTART;TZID=Europe/Berlin:20270123T203000
 DTEND;TZID=Europe/Berlin:20270124T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:banff-centre-mountain-film-festival-world-tour-2027-20270123-1930@ifg-
  plattform.de
 DESCRIPTION:Einlass: 19:00\n\nDie Filmtour für Bergfans: Die Banff-Tour b
@@ -4361,7 +4453,7 @@ BEGIN:VEVENT
 SUMMARY:PIPPO POLINA
 DTSTART;TZID=Europe/Berlin:20270124T200000
 DTEND;TZID=Europe/Berlin:20270125T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:pippo-polina-20270124-1900@ifg-plattform.de
 DESCRIPTION:Solo in Concerto 2027 (Special Guest: Elisa Sandrini)\n\nEinla
  ss: 18:00\n\n1987 stand Pippo Pollina erstmals als Liedermacher auf der B
@@ -4403,7 +4495,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270124T200000
 DTEND;TZID=Europe/Berlin:20270125T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:das-abschiedsdinner-20270124-1900@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -4431,7 +4523,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270124T210000
 DTEND;TZID=Europe/Berlin:20270125T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270124-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -4463,7 +4555,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Lounge Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270125T210000
 DTEND;TZID=Europe/Berlin:20270126T230000
-DTSTAMP:20261130T230011Z
+DTSTAMP:20261201T230011Z
 UID:comedy-lounge-ingolstadt-20270125-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 18:00\n\nASAP präsentiert\n\nFlorian Simbecks\nComed
  y Lounge Ingolstadt\nSport Treff und Senners Alm\n \n\nWillkommen bei der 
@@ -4489,7 +4581,7 @@ BEGIN:VEVENT
 SUMMARY:KONTRAPUNKT 2.2.
 DTSTART;TZID=Europe/Berlin:20270128T200000
 DTEND;TZID=Europe/Berlin:20270129T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:kontrapunkt-2-2-20270128-1900@ifg-plattform.de
 DESCRIPTION:Eine musikalische Synthese aus analoger Tradition und digitale
  r Gegenwart\n\nEinlass: 18:30\n\nBesetzung:\n•	Annie Rapsch: Violine\n
@@ -4507,7 +4599,7 @@ BEGIN:VEVENT
 SUMMARY:Live-Talk &amp\; Musik
 DTSTART;TZID=Europe/Berlin:20270128T210000
 DTEND;TZID=Europe/Berlin:20270128T230000
-DTSTAMP:20261130T230010Z
+DTSTAMP:20261201T230010Z
 UID:live-talk-amp-musik-20270128-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 19:30\n\nNils Wülker zählt zu den erfolgreichsten d
  eutschen Jazztrompetern.\nSeine Musik verbindet Jazz mit Pop\, Hip-Hop\nun
@@ -4527,7 +4619,7 @@ BEGIN:VEVENT
 SUMMARY:Simon Pearce
 DTSTART;TZID=Europe/Berlin:20270129T210000
 DTEND;TZID=Europe/Berlin:20270130T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:simon-pearce-20270129-2000@ifg-plattform.de
 DESCRIPTION:Funny Bones\n\nEinlass: 19:00\n\nComedy steckt überall. Und S
  imon Pearce – der hat sie in den Knochen. Klingt komisch\, ist aber Funn
@@ -4562,7 +4654,7 @@ BEGIN:VEVENT
 SUMMARY:RapAct
 DTSTART;TZID=Europe/Berlin:20270129T210000
 DTEND;TZID=Europe/Berlin:20270130T005900
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:rapact-20270129-2000@ifg-plattform.de
 DESCRIPTION:Im RapSpot fordern wir Schauspieler*innen des Stadttheater Ing
  olstadt und die Hip Hop Künstler*innen heraus - in einer etwas anderen Ga
@@ -4581,7 +4673,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270130T210000
 DTEND;TZID=Europe/Berlin:20270131T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-tiefseefisch-20270130-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -4613,7 +4705,7 @@ BEGIN:VEVENT
 SUMMARY:Loisach Marci
 DTSTART;TZID=Europe/Berlin:20270130T210000
 DTEND;TZID=Europe/Berlin:20270131T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:loisach-marci-20270130-2000@ifg-plattform.de
 DESCRIPTION:Elektronische Energie trifft auf alpine Klangwelten\n\nAlphorn
  \, Beats und Soundflächen formen neue Räume. Tradition und Gegenwart ver
@@ -4630,7 +4722,7 @@ BEGIN:VEVENT
 SUMMARY:DJ BATTLE
 DTSTART;TZID=Europe/Berlin:20270130T210000
 DTEND;TZID=Europe/Berlin:20270131T060000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:dj-battle-20270130-2000@ifg-plattform.de
 DESCRIPTION:Mehrere DJ liefern sich ein musikalisches Duell\n\nEinlass: 19
  :00\n\nMehrere DJ liefern sich ein musikalisches Duell mit den besten Tech
@@ -4645,7 +4737,7 @@ BEGIN:VEVENT
 SUMMARY:Kombiführung Lechner Museum und Skulpturenpark
 DTSTART;TZID=Europe/Berlin:20270131T120000
 DTEND;TZID=Europe/Berlin:20270131T140000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:kombif-hrung-lechner-museum-und-skulpturenpark-20270131-1100@ifg-platt
  form.de
 DESCRIPTION:Lechner Museum Ingolstadt und Skulpturenpark Obereichstätt\n\
@@ -4668,7 +4760,7 @@ BEGIN:VEVENT
 SUMMARY:Drei Minuten Mit Der Wirklichkeit
 DTSTART;TZID=Europe/Berlin:20270203T210000
 DTEND;TZID=Europe/Berlin:20270203T233000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:drei-minuten-mit-der-wirklichkeit-20270203-2000@ifg-plattform.de
 DESCRIPTION:Schauspiel mit Musik\n\nEinlass: 19:40\n\nDie junge Ballett-Ta
  ̈nzerin Giulietta aus Berlin will eigentlich nur wissen\, was an diesem T
@@ -4697,7 +4789,7 @@ BEGIN:VEVENT
 SUMMARY:Sons Of Odin &amp\; The Ides of March
 DTSTART;TZID=Europe/Berlin:20270205T210000
 DTEND;TZID=Europe/Berlin:20270206T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:sons-of-odin-amp-the-ides-of-march-20270205-2000@ifg-plattform.de
 DESCRIPTION:Manowar &amp\; Iron Maiden Tribute at its best\n\nEinlass: 19:
  00\n\nWARM-UP-PARTY for MANOWAR - 06.02.2026 INGOLSTADT SATURN ARENA\n\nMi
@@ -4760,7 +4852,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Pop
 DTSTART;TZID=Europe/Berlin:20270212T210000
 DTEND;TZID=Europe/Berlin:20270213T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:dr-pop-20270212-2000@ifg-plattform.de
 DESCRIPTION:Hitverdächtig\n\nEinlass: 19:00\n\nDr. Pop kommt am Freitag\,
   den 12.02.2027 um 20:00 Uhr mit seinem Programm „Hitverdächtig“ in d
@@ -4788,7 +4880,7 @@ BEGIN:VEVENT
 SUMMARY:THERMENKONZERT MIT ANDREA &amp\; STEFANO
 DTSTART;TZID=Europe/Berlin:20270213T190000
 DTEND;TZID=Europe/Berlin:20270213T230000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230007Z
 UID:thermenkonzert-mit-andrea-amp-stefano-20270213-1800@ifg-plattform.de
 DESCRIPTION:Valentinsspecial mit Wohlfühlfaktor\n\nEinlass: 10:00\n\nRoma
  ntische Lichter und jede Menge Liebe liegen einen Tag vor dem Valentinstag
@@ -4803,7 +4895,7 @@ BEGIN:VEVENT
 SUMMARY:Dein Mit-Sing-Konzert
 DTSTART;TZID=Europe/Berlin:20270213T210000
 DTEND;TZID=Europe/Berlin:20270213T233000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:dein-mit-sing-konzert-20270213-2000@ifg-plattform.de
 DESCRIPTION:Motto: 80er!!!\n\nEinlass: 19:00\n\nDein Mit-Sing-Konzert mit 
  Ohrwurmgarantie!\n\nSing mit mir die besten Hits der 80er!\nEgal ob Profi 
@@ -4816,7 +4908,7 @@ BEGIN:VEVENT
 SUMMARY:Impro ausprobieren – 5x eintauchen!
 DTSTART;TZID=Europe/Berlin:20270216T193000
 DTEND;TZID=Europe/Berlin:20270216T223000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:impro-ausprobieren-5x-eintauchen-20270216-1930@ifg-plattform.de
 RRULE:FREQ=WEEKLY;UNTIL=20270316T225959Z;INTERVAL=1;BYDAY=TU
 DESCRIPTION:Fünf Einheiten zum Kennenlernen des Improvisationstheaters: s
@@ -4831,7 +4923,7 @@ BEGIN:VEVENT
 SUMMARY:Die Zimmerschlacht
 DTSTART;TZID=Europe/Berlin:20270217T210000
 DTEND;TZID=Europe/Berlin:20270217T233000
-DTSTAMP:20261130T230007Z
+DTSTAMP:20261201T230007Z
 UID:die-zimmerschlacht-20270217-2000@ifg-plattform.de
 DESCRIPTION:Tragikomödie\n\nEinlass: 19:40\n\nIm Wohnzimmer von Felix und
   Trude Fürst – einem Ehepaar in den Mitt vierzigern – herrscht dicke 
@@ -4856,7 +4948,7 @@ BEGIN:VEVENT
 SUMMARY:Marimbarpa - „Alles außergewöhnlich"
 DTSTART;TZID=Europe/Berlin:20270218T200000
 DTEND;TZID=Europe/Berlin:20270219T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:marimbarpa-alles-au-ergew-hnlich-20270218-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nWenn Marimbaphon (Bernhard Reitberger) und H
  arfe (Beate Fürbacher) \naufeinandertreffen\, entsteht ein außergewöhnl
@@ -4875,7 +4967,7 @@ BEGIN:VEVENT
 SUMMARY:6. Abonnementkonzert
 DTSTART;TZID=Europe/Berlin:20270218T210000
 DTEND;TZID=Europe/Berlin:20270219T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:6-abonnementkonzert-20270218-2000@ifg-plattform.de
 DESCRIPTION:Dejan Lazić: Klavier - Ariel Zuckermann: Leitung\n\nEr ist ei
  n Klavierpoet. Wenn Dejan Lazić in die Tasten greift\, vereinen sich klas
@@ -4892,7 +4984,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270219T170000
 DTEND;TZID=Europe/Berlin:20270219T190000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:die-sch-ne-und-das-biest-das-musical-20270219-1600@ifg-plattform.de
 DESCRIPTION:Einlass: 15:00\n\nUngeheuer schön: In seinem Musical-Highligh
  t „Die Schöne und das Biest“\, erzählt das Theater Liberi eindrucksv
@@ -4930,7 +5022,7 @@ BEGIN:VEVENT
 SUMMARY:William Wahl
 DTSTART;TZID=Europe/Berlin:20270219T210000
 DTEND;TZID=Europe/Berlin:20270220T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:william-wahl-20270219-2000@ifg-plattform.de
 DESCRIPTION:wahlweise\n\nEinlass: 19:00\n\nMit "wahlweise" präsentiert Wi
  lliam Wahl sein drittes Programm. \nSeine Wahlgesänge ertönen nicht nur 
@@ -4951,7 +5043,7 @@ BEGIN:VEVENT
 SUMMARY:Noize Attack Vol. 22
 DTSTART;TZID=Europe/Berlin:20270220T193000
 DTEND;TZID=Europe/Berlin:20270221T004000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:noize-attack-vol-22-20270220-1830@ifg-plattform.de
 DESCRIPTION:Flaming Fenix · Mattes · Why · seaweather · Nothing Like Y
  ou\n\nEinlass: 18:00\n\nNoize Attack Vol. 22 bringt fünf Bands ins Kultur
@@ -4973,7 +5065,7 @@ BEGIN:VEVENT
 SUMMARY:Robert Palfrader
 DTSTART;TZID=Europe/Berlin:20270221T200000
 DTEND;TZID=Europe/Berlin:20270222T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:robert-palfrader-20270221-1900@ifg-plattform.de
 DESCRIPTION:Testament\n\nEinlass: 18:00\n\nDas neue Programm! Nicht unbedi
  ngt sein letzter Wille\, aber definitiv sein neues Comedy Solo-Programm. K
@@ -4999,7 +5091,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Lounge Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270222T210000
 DTEND;TZID=Europe/Berlin:20270223T230000
-DTSTAMP:20261130T230012Z
+DTSTAMP:20261201T230011Z
 UID:comedy-lounge-ingolstadt-20270222-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 18:00\n\nASAP präsentiert\n\nFlorian Simbecks\nComed
  y Lounge Ingolstadt\nSport Treff und Senners Alm\n \n\nWillkommen bei der 
@@ -5025,7 +5117,7 @@ BEGIN:VEVENT
 SUMMARY:Andy Borg
 DTSTART;TZID=Europe/Berlin:20270223T190000
 DTEND;TZID=Europe/Berlin:20270224T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:andy-borg-20270223-1800@ifg-plattform.de
 DESCRIPTION:Solokonzert\n\nEinlass: 17:00\n\nBei Andy Borg bekommt das Pub
  likum\, was es erwartet\, den klassischen Schlager\, die schönsten Oldies
@@ -5077,7 +5169,7 @@ BEGIN:VEVENT
 SUMMARY:Der zugewandte Hund - Sami el Ayachi
 DTSTART;TZID=Europe/Berlin:20270224T210000
 DTEND;TZID=Europe/Berlin:20270225T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:der-zugewandte-hund-sami-el-ayachi-20270224-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 19:00\n\nDer zugewandte Hund! Und warum er den zugewa
  ndten Menschen braucht.\n\nUnsere Hunde hören uns zu – auch dann\, wenn
@@ -5103,7 +5195,7 @@ BEGIN:VEVENT
 SUMMARY:FEMALE INSTICTS
 DTSTART;TZID=Europe/Berlin:20270225T200000
 DTEND;TZID=Europe/Berlin:20270226T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:female-insticts-20270225-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nFEMALE INSTINCTS - ein besonderes und spanne
  ndes Jazz Crossover Programm\, das aus dem Herzen spricht:\nStimmen versch
@@ -5131,7 +5223,7 @@ BEGIN:VEVENT
 SUMMARY:Scala &amp\; Kolacny Brothers
 DTSTART;TZID=Europe/Berlin:20270226T210000
 DTEND;TZID=Europe/Berlin:20270227T005900
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:scala-amp-kolacny-brothers-20270226-2000@ifg-plattform.de
 DESCRIPTION:Scala 30 - Rock Classics\n\nEinlass: 19:00\n\nFeiern Sie 30 Ja
  hre Scala &amp\; Kolacny Brothers mit „Scala 30“ \n\nBegleiten Sie uns
@@ -5153,7 +5245,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20270227T193000
 DTEND;TZID=Europe/Berlin:20270228T000000
-DTSTAMP:20261130T230008Z
+DTSTAMP:20261201T230008Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20270227-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
