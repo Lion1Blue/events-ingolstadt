@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Größte Singleparty der Region
 DTSTART;TZID=Europe/Berlin:20261225T220000
 DTEND;TZID=Europe/Berlin:20261226T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:gr-te-singleparty-der-region-20261225-2100@ifg-plattform.de
 DESCRIPTION:Herbst/Winter 2026\n\nEinlass: 21:00\n\nEs ist wieder soweit: 
  Die größte SINGLE PARTY der Region macht Station in Ingolstadt\, am 1. W
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:BACH TOTAL (2)
 DTSTART;TZID=Europe/Berlin:20261226T190000
 DTEND;TZID=Europe/Berlin:20261226T200000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:bach-total-2-20261226-1800@ifg-plattform.de
 DESCRIPTION:Das gesamte Orgelwerk Johann Sebastian  Bachs in 16 Konzerten 
  (02/16)\n\nEinlass: 17:00\n\nOliver Scheffels interpretiert in 16 Konzerte
@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Kuschelparty Ingolstadt Weihnachten
 DTSTART;TZID=Europe/Berlin:20261226T190000
 DTEND;TZID=Europe/Berlin:20261226T230000
-DTSTAMP:20261223T230007Z
+DTSTAMP:20261224T230006Z
 UID:kuschelparty-ingolstadt-weihnachten-20261226-1800@ifg-plattform.de
 DESCRIPTION:Geborgenheit\, Wärme\, Begegnung\, Nähe spüren\, Grenzen ac
  hten\, Vertrauen\, Entspannung\, Regeneration - ein Ort für dich.\n\nEinl
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Back 2the Roots
 DTSTART;TZID=Europe/Berlin:20261226T230000
 DTEND;TZID=Europe/Berlin:20261227T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:back-2the-roots-20261226-2200@ifg-plattform.de
 DESCRIPTION:Pflichttermin für alle Hip Hop und R'n'B Fans\n\nEinlass: 22:
  00\n\nWir freuen uns nach gutem Feedback und Nachfrage Part 5 zu Starten! 
@@ -83,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Sonntagsführung durch die Dauerausstellung
 DTSTART;TZID=Europe/Berlin:20261227T150000
 DTEND;TZID=Europe/Berlin:20261227T163000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:sonntagsf-hrung-durch-die-dauerausstellung-20261227-1400@ifg-plattform
  .de
 DESCRIPTION:mit Sonja Stopschinski\n\nDas barocke Museumsgebäude wurde vo
@@ -100,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20261227T193000
 DTEND;TZID=Europe/Berlin:20261228T000000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20261227-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Lounge Ingolstadt
 DTSTART;TZID=Europe/Berlin:20261228T210000
 DTEND;TZID=Europe/Berlin:20261229T230000
-DTSTAMP:20261223T230015Z
+DTSTAMP:20261224T230010Z
 UID:comedy-lounge-ingolstadt-20261228-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 18:00\n\nWecon Netzwerk\npräsentiert\n\nFlorian Simb
  ecks\nComedy Lounge Ingolstadt\nSport Treff und Senners Alm\n \n\nWillkomm
@@ -148,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:Blue Skies
 DTSTART;TZID=Europe/Berlin:20261229T203000
 DTEND;TZID=Europe/Berlin:20261230T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:blue-skies-20261229-1930@ifg-plattform.de
 DESCRIPTION:basierend auf dem Roman „Blue Skies“ von T. Coraghessan Bo
  yle\n\nIn Kalifornien lässt die Hitze regelmäßig alles in Flammen auf g
@@ -178,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Blue Skies
 DTSTART;TZID=Europe/Berlin:20261230T203000
 DTEND;TZID=Europe/Berlin:20261231T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:blue-skies-20261230-1930@ifg-plattform.de
 DESCRIPTION:basierend auf dem Roman „Blue Skies“ von T. Coraghessan Bo
  yle\n\nIn Kalifornien lässt die Hitze regelmäßig alles in Flammen auf g
@@ -208,7 +208,7 @@ BEGIN:VEVENT
 SUMMARY:Silvesterkonzert der Berliner Philharmoniker live im Kino
 DTSTART;TZID=Europe/Berlin:20261231T180000
 DTEND;TZID=Europe/Berlin:20261231T200000
-DTSTAMP:20261223T230009Z
+DTSTAMP:20261224T230007Z
 UID:silvesterkonzert-der-berliner-philharmoniker-live-im-kino-20261231-170
  0@ifg-plattform.de
 DESCRIPTION:Silvesterkonzert der Berliner Philharmoniker live im Kino: ein
@@ -238,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Silvester. Exklusiv.
 DTSTART;TZID=Europe/Berlin:20261231T193000
 DTEND;TZID=Europe/Berlin:20270101T005900
-DTSTAMP:20261223T230009Z
+DTSTAMP:20261224T230007Z
 UID:silvester-exklusiv-20261231-1830@ifg-plattform.de
 DESCRIPTION:Der perfekte kulinarische Abschluss für das Jahr 2026.\n\nErl
  eben Sie unser einzigartiges 7-Gänge-Menü mit Eleganz\, Texturspiel und 
@@ -258,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20261231T200000
 DTEND;TZID=Europe/Berlin:20270101T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20261231-1900@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -286,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:Silvesterparty im Golfclub Ingolstadt mit DJ Daniel Melegi
 DTSTART;TZID=Europe/Berlin:20261231T220000
 DTEND;TZID=Europe/Berlin:20270101T030000
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230009Z
 UID:silvesterparty-im-golfclub-ingolstadt-mit-dj-daniel-melegi-20261231-21
  00@ifg-plattform.de
 DESCRIPTION:Einlass: 21:00\n\nLass uns gemeinsam ins Neue Jahr feiern. Am 
@@ -303,7 +303,7 @@ BEGIN:VEVENT
 SUMMARY:Bierverkostung der Extraklasse - Flüssiges Gold
 DTSTART;TZID=Europe/Berlin:20270102T160000
 DTEND;TZID=Europe/Berlin:20270102T190000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:bierverkostung-der-extraklasse-fl-ssiges-gold-20270102-1500@ifg-plattf
  orm.de
 DESCRIPTION:Einlass: 10:00\n\nIn drei Stunden gibt es viele spannende Gesc
@@ -323,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:Traumfabrik: KALEIDOSKOPIA Tour
 DTSTART;TZID=Europe/Berlin:20270102T170000
 DTEND;TZID=Europe/Berlin:20270102T191500
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:traumfabrik-kaleidoskopia-tour-20270102-1600@ifg-plattform.de
 DESCRIPTION:Traumfabrik – das Showtheater der Phantasie: KALEIDOSKOPIA T
  our Dez 2026 – Feb 2027\n\nDie neue Show der Traumfabrik erschafft ein w
@@ -354,7 +354,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270102T203000
 DTEND;TZID=Europe/Berlin:20270103T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270102-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270103T150000
 DTEND;TZID=Europe/Berlin:20270104T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270103-1400@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -410,7 +410,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270104T203000
 DTEND;TZID=Europe/Berlin:20270105T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270104-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -438,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270107T203000
 DTEND;TZID=Europe/Berlin:20270108T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:tod-eines-handlungsreisenden-20270107-1930@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -468,7 +468,7 @@ BEGIN:VEVENT
 SUMMARY:Rad Gumbo &amp\; Günter Grünwald
 DTSTART;TZID=Europe/Berlin:20270107T210000
 DTEND;TZID=Europe/Berlin:20270108T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:rad-gumbo-amp-g-nter-gr-nwald-20270107-2000@ifg-plattform.de
 DESCRIPTION:Bayerisches Kabarett trifft Southern Blues\n\nEinlass: 19:00\n
  \nGünter Grünwald ist einer der ganz großen bayerischen Kabarettisten u
@@ -495,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270108T210000
 DTEND;TZID=Europe/Berlin:20270109T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270108-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -527,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:Eröffnungsball
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270110T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:er-ffnungsball-20270109-1900@ifg-plattform.de
 DESCRIPTION:zur Faschings-Saison 2027 der VFG Gerolfing\n\nEinlass: 18:00\
  n\nLivemusik mit der Partyband Dissplay
@@ -538,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270109T203000
 DTEND;TZID=Europe/Berlin:20270110T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:tod-eines-handlungsreisenden-20270109-1930@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -568,7 +568,7 @@ BEGIN:VEVENT
 SUMMARY:Krönungsball
 DTSTART;TZID=Europe/Berlin:20270109T210000
 DTEND;TZID=Europe/Berlin:20270110T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:kr-nungsball-20270109-2000@ifg-plattform.de
 DESCRIPTION:Ein letztes Mal im Stadttheater!\n\nEinlass: 19:00\n\nAm 09.01
  .2027 ist es wieder so weit: Unser traditioneller Krönungsball steht vor 
@@ -588,7 +588,7 @@ BEGIN:VEVENT
 SUMMARY:Family Magic Show mit Sven Catello
 DTSTART;TZID=Europe/Berlin:20270110T120000
 DTEND;TZID=Europe/Berlin:20270110T130000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:family-magic-show-mit-sven-catello-20270110-1100@ifg-plattform.de
 DESCRIPTION:Eine Veranstaltung für die ganze Familie\n\nEinlass: 10:45\n\
  nFamily Magic Show - \nSven Catello lädt zur Zaubershow.\n\nEingeladen si
@@ -617,7 +617,7 @@ BEGIN:VEVENT
 SUMMARY:Finissage: Habe die Ehre!
 DTSTART;TZID=Europe/Berlin:20270110T120000
 DTEND;TZID=Europe/Berlin:20270110T170000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:finissage-habe-die-ehre-20270110-1100@ifg-plattform.de
 DESCRIPTION:Finissage der Ausstellung „Making Max Emanuel. Wie wird man 
  zur Legende?“\n\nEinlass: 10:00\n\nNach fast einem Jahr verabschiedet si
@@ -711,7 +711,7 @@ BEGIN:VEVENT
 SUMMARY:Family Magic Show mit Sven Catello
 DTSTART;TZID=Europe/Berlin:20270110T150000
 DTEND;TZID=Europe/Berlin:20270110T160000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:family-magic-show-mit-sven-catello-20270110-1400@ifg-plattform.de
 DESCRIPTION:Eine Veranstaltung für die ganze Familie\n\nEinlass: 13:45\n\
  nFamily Magic Show - \nSven Catello lädt zur Zaubershow.\n\nEingeladen si
@@ -740,7 +740,7 @@ BEGIN:VEVENT
 SUMMARY:Öffentliche Führung
 DTSTART;TZID=Europe/Berlin:20270110T160000
 DTEND;TZID=Europe/Berlin:20270110T170000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:ffentliche-f-hrung-20270110-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 14:45\n\nDer Umbau der sogenannten Gießereihalle zur
   neuen Heimstätte des Museums für Konkrete Kunst und Design (MKKD) nach 
@@ -761,7 +761,7 @@ BEGIN:VEVENT
 SUMMARY:Family Magic Show mit Sven Catello
 DTSTART;TZID=Europe/Berlin:20270110T170000
 DTEND;TZID=Europe/Berlin:20270110T180000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:family-magic-show-mit-sven-catello-20270110-1600@ifg-plattform.de
 DESCRIPTION:Eine Veranstaltung für die ganze Familie\n\nEinlass: 15:45\n\
  nFamily Magic Show - \nSven Catello lädt zur Zaubershow.\n\nEingeladen si
@@ -790,7 +790,7 @@ BEGIN:VEVENT
 SUMMARY:10. Januar 1937: VfB Ringsee - 1. FC Nürnberg
 DTSTART;TZID=Europe/Berlin:20270110T180000
 DTEND;TZID=Europe/Berlin:20270110T193000
-DTSTAMP:20261223T230022Z
+DTSTAMP:20261224T230013Z
 UID:10-januar-1937-vfb-ringsee-1-fc-n-rnberg-20270110-1700@ifg-plattform.d
  e
 DESCRIPTION:Der drittälteste noch erhaltene Film der Stadtgeschichte\n\nE
@@ -816,7 +816,7 @@ BEGIN:VEVENT
 SUMMARY:Best of Musicals
 DTSTART;TZID=Europe/Berlin:20270110T200000
 DTEND;TZID=Europe/Berlin:20270110T223000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:best-of-musicals-20270110-1900@ifg-plattform.de
 DESCRIPTION:DAS ORIGINAL\, IMMER WIEDER NEU!\n\nEinlass: 18:00\n\nINGOLSTA
  DT DARF SICH FREUEN: Am Sonntag\, den 10. Januar 2027\, wird das Stadtthea
@@ -846,7 +846,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270110T200000
 DTEND;TZID=Europe/Berlin:20270111T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:tod-eines-handlungsreisenden-20270110-1900@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -876,7 +876,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270110T210000
 DTEND;TZID=Europe/Berlin:20270111T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270110-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -908,7 +908,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270111T210000
 DTEND;TZID=Europe/Berlin:20270112T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270111-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -940,7 +940,7 @@ BEGIN:VEVENT
 SUMMARY:Impro ausprobieren – 5x eintauchen!
 DTSTART;TZID=Europe/Berlin:20270112T193000
 DTEND;TZID=Europe/Berlin:20270112T223000
-DTSTAMP:20261223T230007Z
+DTSTAMP:20261224T230006Z
 UID:impro-ausprobieren-5x-eintauchen-20270112-1930@ifg-plattform.de
 RRULE:FREQ=WEEKLY;UNTIL=20270216T225959Z;INTERVAL=1;BYDAY=TU
 DESCRIPTION:Fünf Einheiten zum Kennenlernen des Improvisationstheaters: s
@@ -955,7 +955,7 @@ BEGIN:VEVENT
 SUMMARY:Les Nuits Barbares
 DTSTART;TZID=Europe/Berlin:20270112T210000
 DTEND;TZID=Europe/Berlin:20270112T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:les-nuits-barbares-20270112-2000@ifg-plattform.de
 DESCRIPTION:Ballet\n\nEinlass: 19:40\n\n„This is a story about a path\, 
  it's always about a path....“ (Hervé Koubi)\n\nFünf Jahre Leben zwisch
@@ -977,7 +977,7 @@ SUMMARY:AININ-Online-Vortrag: Humanoide Robotik – Die Zukunft der Arbeit
   hat 2 Beine
 DTSTART;TZID=Europe/Berlin:20270113T180000
 DTEND;TZID=Europe/Berlin:20270113T193000
-DTSTAMP:20261223T230022Z
+DTSTAMP:20261224T230013Z
 UID:ainin-online-vortrag-humanoide-robotik-die-zukunft-der-arbeit-hat-2-be
  ine-20270113-1700@ifg-plattform.de
 DESCRIPTION:🤖 Humanoide Robotik: Welche Chancen bietet sie für Unterne
@@ -1003,7 +1003,7 @@ BEGIN:VEVENT
 SUMMARY:10. Januar 1937: VfB Ringsee - 1. FC Nürnberg
 DTSTART;TZID=Europe/Berlin:20270114T190000
 DTEND;TZID=Europe/Berlin:20270114T203000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:10-januar-1937-vfb-ringsee-1-fc-n-rnberg-20270114-1800@ifg-plattform.d
  e
 DESCRIPTION:Der drittälteste noch erhaltene Film der Stadtgeschichte\n\nE
@@ -1028,7 +1028,7 @@ BEGIN:VEVENT
 SUMMARY:Regensburger Blechtett
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270115T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:regensburger-blechtett-20270114-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nAm 17.12. lädt das Regensburger Blechtett u
  m 19 Uhr zur  Soirée am Donnerstag ein. Die fünf Blechbläser (Trompeten
@@ -1047,7 +1047,7 @@ BEGIN:VEVENT
 SUMMARY:Wien - Tradition und Aufbruch in der Musik
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270115T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:wien-tradition-und-aufbruch-in-der-musik-20270114-1900@ifg-plattform.d
  e
 DESCRIPTION:Einlass: 18:30\n\nBesetzung: \n\nIrene Wetzler- Mittmann/Gesan
@@ -1068,7 +1068,7 @@ BEGIN:VEVENT
 SUMMARY:5. Abonnementkonzert
 DTSTART;TZID=Europe/Berlin:20270114T210000
 DTEND;TZID=Europe/Berlin:20270115T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:5-abonnementkonzert-20270114-2000@ifg-plattform.de
 DESCRIPTION:Hayoung Choi: Violoncello -     Jascha von der Goltz: Leitung\
  n\n„Selbst im Orchester gespielt zu haben\, das eröffnet Verständnis f
@@ -1086,7 +1086,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine: Spieleabend
 DTSTART;TZID=Europe/Berlin:20270115T190000
 DTEND;TZID=Europe/Berlin:20270116T005900
-DTSTAMP:20261223T230017Z
+DTSTAMP:20261224T230012Z
 UID:stadtkantine-spieleabend-20270115-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
   Ludwigstraße 14 wieder ihre Türen – nicht für Konsum\, sondern für 
@@ -1111,7 +1111,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20270115T193000
 DTEND;TZID=Europe/Berlin:20270116T000000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20270115-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -1133,7 +1133,7 @@ BEGIN:VEVENT
 SUMMARY:CuriOOOOus!
 DTSTART;TZID=Europe/Berlin:20270116T170000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:curioooous-20270116-1600@ifg-plattform.de
 DESCRIPTION:Eine Relaxed Performance von Ceren Oran &amp\; Moving Borders 
  • ab 3 Jahren\n\nWas passiert\, wenn wir etwas Neuem und Unbekanntem beg
@@ -1168,7 +1168,7 @@ BEGIN:VEVENT
 SUMMARY:Soul´n´Roll die Rollschuhdisco in der NEUN
 DTSTART;TZID=Europe/Berlin:20270116T190000
 DTEND;TZID=Europe/Berlin:20270116T230000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:soul-n-roll-die-rollschuhdisco-in-der-neun-20270116-1800@ifg-plattform
  .de
 DESCRIPTION:Einlass: 18:00\n\nDrei Mal im Jahr gehört die (ganze) Neun de
@@ -1187,7 +1187,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20270116T193000
 DTEND;TZID=Europe/Berlin:20270117T000000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20270116-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -1209,7 +1209,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270116T203000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270116-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -1237,7 +1237,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270116T210000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270116-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -1269,7 +1269,7 @@ BEGIN:VEVENT
 SUMMARY:Ü30 Dance Night
 DTSTART;TZID=Europe/Berlin:20270116T220000
 DTEND;TZID=Europe/Berlin:20270117T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:30-dance-night-20270116-2100@ifg-plattform.de
 DESCRIPTION:mit DJ TOMIX\n\nEinlass: 21:00\n\nDJ Tomix aus München spielt
   die besten Hits der 80er\, 90er und 2000er und die Partykracher von heute
@@ -1289,7 +1289,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz und Literatur
 DTSTART;TZID=Europe/Berlin:20270117T120000
 DTEND;TZID=Europe/Berlin:20270118T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:jazz-und-literatur-20270117-1100@ifg-plattform.de
 DESCRIPTION:In Kooperation mit den Jazzfreunden Ingolstadt\n\nAuch im Janu
  ar freuen wir uns auf eine neue Ausgabe von „Jazz und Literatur“ in Ko
@@ -1310,7 +1310,7 @@ BEGIN:VEVENT
 SUMMARY:Jazz &amp\; Literatur 01-27
 DTSTART;TZID=Europe/Berlin:20270117T120000
 DTEND;TZID=Europe/Berlin:20270117T133000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:jazz-amp-literatur-01-27-20270117-1100@ifg-plattform.de
 DESCRIPTION:„Schlafen“\,  • Ein philosophischer Streifzug durch die 
  Nacht und eine persönliche Erkundung der Schlaflosigkeit.\n\nEinlass: 10:
@@ -1354,7 +1354,7 @@ BEGIN:VEVENT
 SUMMARY:CuriOOOOus!
 DTSTART;TZID=Europe/Berlin:20270117T170000
 DTEND;TZID=Europe/Berlin:20270118T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:curioooous-20270117-1600@ifg-plattform.de
 DESCRIPTION:Eine Relaxed Performance von Ceren Oran &amp\; Moving Borders 
  • ab 3 Jahren\n\nWas passiert\, wenn wir etwas Neuem und Unbekanntem beg
@@ -1389,7 +1389,7 @@ BEGIN:VEVENT
 SUMMARY:FASSzination: Das bayrische Magic Dinner
 DTSTART;TZID=Europe/Berlin:20270117T190000
 DTEND;TZID=Europe/Berlin:20270117T220000
-DTSTAMP:20261223T230007Z
+DTSTAMP:20261224T230006Z
 UID:fasszination-das-bayrische-magic-dinner-20270117-1800@ifg-plattform.de
 DESCRIPTION:mit Florian Otto\n\nEinlass: 17:00\n\nEin Abend voller Magie &
  amp\; Humor: Eine kulinarische Reise in die Welt der weißblauen Zauberkun
@@ -1407,7 +1407,7 @@ BEGIN:VEVENT
 SUMMARY:Field Commander C. - The Songs of Leonard Cohen
 DTSTART;TZID=Europe/Berlin:20270117T190000
 DTEND;TZID=Europe/Berlin:20270118T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:field-commander-c-the-songs-of-leonard-cohen-20270117-1800@ifg-plattfo
  rm.de
 DESCRIPTION:Early Works - Die Abschiedstour\n\nEinlass: 17:00\n\nField Com
@@ -1431,7 +1431,7 @@ BEGIN:VEVENT
 SUMMARY:Dancing Dreams - Klassik meets Tango
 DTSTART;TZID=Europe/Berlin:20270117T200000
 DTEND;TZID=Europe/Berlin:20270117T230000
-DTSTAMP:20261223T230010Z
+DTSTAMP:20261224T230008Z
 UID:dancing-dreams-klassik-meets-tango-20270117-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nDie Veranstaltung verbindet internationale K
  ünstlerinnen und Künstler mit einer besonderen Beziehung zu Neuburg: Der
@@ -1455,7 +1455,7 @@ BEGIN:VEVENT
 SUMMARY:Gräfin Mariza
 DTSTART;TZID=Europe/Berlin:20270118T210000
 DTEND;TZID=Europe/Berlin:20270118T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:gr-fin-mariza-20270118-2000@ifg-plattform.de
 DESCRIPTION:Operette\n\nEinlass: 19:40\n\nWir freuen uns auf die große Ne
  uinszenierung der Gräfin Mariza\, Kálmáns musikalischem Feuerwerk in ö
@@ -1487,7 +1487,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270118T210000
 DTEND;TZID=Europe/Berlin:20270119T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270118-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -1519,7 +1519,7 @@ BEGIN:VEVENT
 SUMMARY:ROLAND JANKOWSKY
 DTSTART;TZID=Europe/Berlin:20270119T210000
 DTEND;TZID=Europe/Berlin:20270120T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:roland-jankowsky-20270119-2000@ifg-plattform.de
 DESCRIPTION:WENN OVERBECK KOMMT …\n\nEinlass: 19:00\n\nRoland Jankowsky 
  kennen die meisten als den etwas sonderbaren Kommissar Overbeck aus der Ku
@@ -1546,7 +1546,7 @@ BEGIN:VEVENT
 SUMMARY:BVMW Jahresempfang 2027 powered by Audi Event Solutions
 DTSTART;TZID=Europe/Berlin:20270121T190000
 DTEND;TZID=Europe/Berlin:20270122T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:bvmw-jahresempfang-2027-powered-by-audi-event-solutions-20270121-1800@
  ifg-plattform.de
 DESCRIPTION:Antrieb 2027 - in Führung gehen\n\nWie bleibt mein Unternehme
@@ -1573,7 +1573,7 @@ BEGIN:VEVENT
 SUMMARY:DER NUSSKNACKER
 DTSTART;TZID=Europe/Berlin:20270121T200000
 DTEND;TZID=Europe/Berlin:20270121T220000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-nussknacker-20270121-1900@ifg-plattform.de
 DESCRIPTION:Classico Ballet Napoli - Klassisches Ballett\n\nEinlass: 18:00
  \n\nDER NUSSKNACKER \n\nBallett in 2 Akten Musik von P. I. Tschaikowsky\nN
@@ -1598,7 +1598,7 @@ SUMMARY:PROJECT FIVE - GITARRE &amp\; STREICHQUARTETT - Zwischen Sturm und
   Stille
 DTSTART;TZID=Europe/Berlin:20270121T200000
 DTEND;TZID=Europe/Berlin:20270122T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:project-five-gitarre-amp-streichquartett-zwischen-sturm-und-stille-202
  70121-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nZwischen Sturm und Stille\n\n\nVon barocker 
@@ -1626,7 +1626,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270121T203000
 DTEND;TZID=Europe/Berlin:20270122T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270121-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -1654,7 +1654,7 @@ BEGIN:VEVENT
 SUMMARY:Stadtkantine: Konzert Clementine Thieves feat. Entschuldigong
 DTSTART;TZID=Europe/Berlin:20270122T190000
 DTEND;TZID=Europe/Berlin:20270123T005900
-DTSTAMP:20261223T230017Z
+DTSTAMP:20261224T230012Z
 UID:stadtkantine-konzert-clementine-thieves-feat-entschuldigong-20270122-1
  800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
@@ -1683,7 +1683,7 @@ BEGIN:VEVENT
 SUMMARY:Joe Bausch _ Live in Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270122T210000
 DTEND;TZID=Europe/Berlin:20270122T230000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:joe-bausch-live-in-ingolstadt-20270122-2000@ifg-plattform.de
 DESCRIPTION:Arzt\, Kriminalexperte\, Schauspieler &amp\; Tatort-Star über
   die Geheimnisse des Verbrechens.\n\nEinlass: 19:00\n\nKriminologie pur: D
@@ -1714,7 +1714,7 @@ BEGIN:VEVENT
 SUMMARY:Brauereiführung
 DTSTART;TZID=Europe/Berlin:20270123T163000
 DTEND;TZID=Europe/Berlin:20270123T180000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:brauereif-hrung-20270123-1530@ifg-plattform.de
 DESCRIPTION:Einlass: 10:00\n\nBei unseren regelmäßigen Brauereiführunge
  n führen wir dich ein in die Biergeschichte der Stadt und unserer Brauere
@@ -1733,7 +1733,7 @@ BEGIN:VEVENT
 SUMMARY:Teenieparty - Save the Date
 DTSTART;TZID=Europe/Berlin:20270123T190000
 DTEND;TZID=Europe/Berlin:20270123T230000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:teenieparty-save-the-date-20270123-1800@ifg-plattform.de
 DESCRIPTION:Einlass: 17:30\n\nDu bist zwischen 10 und 15 Jahren? Dann sei 
  dabei und feiere die coolste Party in der elternfreien Zone!
@@ -1744,7 +1744,7 @@ BEGIN:VEVENT
 SUMMARY:Banff Centre Mountain Film Festival World Tour 2027
 DTSTART;TZID=Europe/Berlin:20270123T203000
 DTEND;TZID=Europe/Berlin:20270124T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:banff-centre-mountain-film-festival-world-tour-2027-20270123-1930@ifg-
  plattform.de
 DESCRIPTION:Einlass: 19:00\n\nDie Filmtour für Bergfans: Die Banff-Tour b
@@ -1761,7 +1761,7 @@ BEGIN:VEVENT
 SUMMARY:PIPPO POLINA
 DTSTART;TZID=Europe/Berlin:20270124T200000
 DTEND;TZID=Europe/Berlin:20270125T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:pippo-polina-20270124-1900@ifg-plattform.de
 DESCRIPTION:Solo in Concerto 2027 (Special Guest: Elisa Sandrini)\n\nEinla
  ss: 18:00\n\n1987 stand Pippo Pollina erstmals als Liedermacher auf der B
@@ -1803,7 +1803,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270124T200000
 DTEND;TZID=Europe/Berlin:20270125T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270124-1900@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -1831,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270124T210000
 DTEND;TZID=Europe/Berlin:20270125T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270124-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -1863,7 +1863,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Lounge Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270126T210000
 DTEND;TZID=Europe/Berlin:20270127T230000
-DTSTAMP:20261223T230015Z
+DTSTAMP:20261224T230011Z
 UID:comedy-lounge-ingolstadt-20270126-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 18:00\n\nWecon Netzwerk\npräsentiert\n\nFlorian Simb
  ecks\nComedy Lounge Ingolstadt\nSport Treff und Senners Alm\n \n\nWillkomm
@@ -1889,7 +1889,7 @@ BEGIN:VEVENT
 SUMMARY:50 Jahre Audi Fünfzylindermotor
 DTSTART;TZID=Europe/Berlin:20270127T120000
 DTEND;TZID=Europe/Berlin:20270128T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:50-jahre-audi-f-nfzylindermotor-20270127-1100@ifg-plattform.de
 DESCRIPTION:Sein Klang ist sein Erkennungsmerkmal und macht ihn schon von 
  Weitem unverwechselbar:\nDer Audi Fünfzylindermotor mit seinem durch die 
@@ -1907,7 +1907,7 @@ BEGIN:VEVENT
 SUMMARY:KONTRAPUNKT 2.2.
 DTSTART;TZID=Europe/Berlin:20270128T200000
 DTEND;TZID=Europe/Berlin:20270129T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:kontrapunkt-2-2-20270128-1900@ifg-plattform.de
 DESCRIPTION:Eine musikalische Synthese aus analoger Tradition und digitale
  r Gegenwart\n\nEinlass: 18:30\n\nBesetzung:\n•	Annie Rapsch: Violine\n
@@ -1925,7 +1925,7 @@ BEGIN:VEVENT
 SUMMARY:Live-Talk &amp\; Musik
 DTSTART;TZID=Europe/Berlin:20270128T210000
 DTEND;TZID=Europe/Berlin:20270128T230000
-DTSTAMP:20261223T230009Z
+DTSTAMP:20261224T230008Z
 UID:live-talk-amp-musik-20270128-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 19:30\n\nNils Wülker zählt zu den erfolgreichsten d
  eutschen Jazztrompetern.\nSeine Musik verbindet Jazz mit Pop\, Hip-Hop\nun
@@ -1945,7 +1945,7 @@ BEGIN:VEVENT
 SUMMARY:Simon Pearce
 DTSTART;TZID=Europe/Berlin:20270129T210000
 DTEND;TZID=Europe/Berlin:20270130T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:simon-pearce-20270129-2000@ifg-plattform.de
 DESCRIPTION:Funny Bones\n\nEinlass: 19:00\n\nComedy steckt überall. Und S
  imon Pearce – der hat sie in den Knochen. Klingt komisch\, ist aber Funn
@@ -1980,7 +1980,7 @@ BEGIN:VEVENT
 SUMMARY:RapAct
 DTSTART;TZID=Europe/Berlin:20270129T210000
 DTEND;TZID=Europe/Berlin:20270130T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:rapact-20270129-2000@ifg-plattform.de
 DESCRIPTION:Im RapSpot fordern wir Schauspieler*innen des Stadttheater Ing
  olstadt und die Hip Hop Künstler*innen heraus - in einer etwas anderen Ga
@@ -1999,7 +1999,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270130T210000
 DTEND;TZID=Europe/Berlin:20270131T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270130-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2031,7 +2031,7 @@ BEGIN:VEVENT
 SUMMARY:Loisach Marci
 DTSTART;TZID=Europe/Berlin:20270130T210000
 DTEND;TZID=Europe/Berlin:20270131T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:loisach-marci-20270130-2000@ifg-plattform.de
 DESCRIPTION:Elektronische Energie trifft auf alpine Klangwelten\n\nAlphorn
  \, Beats und Soundflächen formen neue Räume. Tradition und Gegenwart ver
@@ -2048,7 +2048,7 @@ BEGIN:VEVENT
 SUMMARY:DJ BATTLE
 DTSTART;TZID=Europe/Berlin:20270130T210000
 DTEND;TZID=Europe/Berlin:20270131T060000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:dj-battle-20270130-2000@ifg-plattform.de
 DESCRIPTION:Mehrere DJ liefern sich ein musikalisches Duell\n\nEinlass: 19
  :00\n\nMehrere DJ liefern sich ein musikalisches Duell mit den besten Tech
@@ -2063,7 +2063,7 @@ BEGIN:VEVENT
 SUMMARY:90er &amp\; 2000er Megaparty
 DTSTART;TZID=Europe/Berlin:20270130T220000
 DTEND;TZID=Europe/Berlin:20270131T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:90er-amp-2000er-megaparty-20270130-2100@ifg-plattform.de
 DESCRIPTION:Deine Retroparty !\n\nEinlass: 21:00\n\nJippie! Die wohl beste
   Party der Stadt\, mit einer immer wechselnden Deko und immer neuen Eventi
@@ -2083,7 +2083,7 @@ BEGIN:VEVENT
 SUMMARY:Erste 90er2000er Megaparty 2027 - Schwarzlicht-Edition
 DTSTART;TZID=Europe/Berlin:20270130T220000
 DTEND;TZID=Europe/Berlin:20270131T040000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:erste-90er2000er-megaparty-2027-schwarzlicht-edition-20270130-2100@ifg
  -plattform.de
 DESCRIPTION:Einlass: 21:00\n\nFreunde der 90/2000er\,\n2027 stehen nicht n
@@ -2107,7 +2107,7 @@ BEGIN:VEVENT
 SUMMARY:Kombiführung Lechner Museum und Skulpturenpark
 DTSTART;TZID=Europe/Berlin:20270131T120000
 DTEND;TZID=Europe/Berlin:20270131T140000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:kombif-hrung-lechner-museum-und-skulpturenpark-20270131-1100@ifg-platt
  form.de
 DESCRIPTION:Lechner Museum Ingolstadt und Skulpturenpark Obereichstätt\n\
@@ -2130,7 +2130,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270201T210000
 DTEND;TZID=Europe/Berlin:20270202T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270201-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2162,7 +2162,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270202T210000
 DTEND;TZID=Europe/Berlin:20270203T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270202-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2194,7 +2194,7 @@ BEGIN:VEVENT
 SUMMARY:Drei Minuten Mit Der Wirklichkeit
 DTSTART;TZID=Europe/Berlin:20270203T210000
 DTEND;TZID=Europe/Berlin:20270203T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:drei-minuten-mit-der-wirklichkeit-20270203-2000@ifg-plattform.de
 DESCRIPTION:Schauspiel mit Musik\n\nEinlass: 19:40\n\nDie junge Ballett-Ta
  ̈nzerin Giulietta aus Berlin will eigentlich nur wissen\, was an diesem T
@@ -2223,7 +2223,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270204T210000
 DTEND;TZID=Europe/Berlin:20270205T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270204-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2256,7 +2256,7 @@ SUMMARY:Stadtkantine: UNKRAUT – in the weeds | Community-Projekt PUSTEBL
  UMEN
 DTSTART;TZID=Europe/Berlin:20270205T190000
 DTEND;TZID=Europe/Berlin:20270206T005900
-DTSTAMP:20261223T230017Z
+DTSTAMP:20261224T230012Z
 UID:stadtkantine-unkraut-in-the-weeds-community-projekt-pusteblumen-202702
  05-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
@@ -2292,7 +2292,7 @@ BEGIN:VEVENT
 SUMMARY:Sons Of Odin &amp\; The Ides of March
 DTSTART;TZID=Europe/Berlin:20270205T210000
 DTEND;TZID=Europe/Berlin:20270206T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:sons-of-odin-amp-the-ides-of-march-20270205-2000@ifg-plattform.de
 DESCRIPTION:Manowar &amp\; Iron Maiden Tribute at its best\n\nEinlass: 19:
  00\n\nWARM-UP-PARTY for MANOWAR - 06.02.2026 INGOLSTADT SATURN ARENA\n\nMi
@@ -2355,7 +2355,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270205T210000
 DTEND;TZID=Europe/Berlin:20270206T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270205-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2387,7 +2387,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270207T200000
 DTEND;TZID=Europe/Berlin:20270208T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270207-1900@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -2415,7 +2415,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270207T210000
 DTEND;TZID=Europe/Berlin:20270208T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270207-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2447,7 +2447,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270208T210000
 DTEND;TZID=Europe/Berlin:20270209T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270208-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2479,7 +2479,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schlacht im Bild – von Snayers bis Kobell
 DTSTART;TZID=Europe/Berlin:20270211T190000
 DTEND;TZID=Europe/Berlin:20270211T200000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:die-schlacht-im-bild-von-snayers-bis-kobell-20270211-1800@ifg-plattfor
  m.de
 DESCRIPTION:Kuratorenführung am Abend\n\nNoch heute werden Kriege in Foto
@@ -2498,7 +2498,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Pop
 DTSTART;TZID=Europe/Berlin:20270212T210000
 DTEND;TZID=Europe/Berlin:20270213T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:dr-pop-20270212-2000@ifg-plattform.de
 DESCRIPTION:Hitverdächtig\n\nEinlass: 19:00\n\nDr. Pop kommt am Freitag\,
   den 12.02.2027 um 20:00 Uhr mit seinem Programm „Hitverdächtig“ in d
@@ -2526,7 +2526,7 @@ BEGIN:VEVENT
 SUMMARY:Bierverkostung - Starkbiere
 DTSTART;TZID=Europe/Berlin:20270213T160000
 DTEND;TZID=Europe/Berlin:20270213T190000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:bierverkostung-starkbiere-20270213-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 10:00\n\nIn drei Stunden gibt es viele spannende Gesc
  hichten über einzelne Brauereien und Bierstile\, deren Geschichte\, Gesch
@@ -2545,7 +2545,7 @@ BEGIN:VEVENT
 SUMMARY:THERMENKONZERT MIT ANDREA &amp\; STEFANO
 DTSTART;TZID=Europe/Berlin:20270213T190000
 DTEND;TZID=Europe/Berlin:20270213T230000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:thermenkonzert-mit-andrea-amp-stefano-20270213-1800@ifg-plattform.de
 DESCRIPTION:Valentinsspecial mit Wohlfühlfaktor\n\nEinlass: 10:00\n\nRoma
  ntische Lichter und jede Menge Liebe liegen einen Tag vor dem Valentinstag
@@ -2560,7 +2560,7 @@ BEGIN:VEVENT
 SUMMARY:Der Diener zweier Herren
 DTSTART;TZID=Europe/Berlin:20270213T203000
 DTEND;TZID=Europe/Berlin:20270214T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-diener-zweier-herren-20270213-1930@ifg-plattform.de
 DESCRIPTION:von Carlo Goldoni Neufassung von Martin Heckmanns • nach den
   Übersetzungen von J. H. Saal und F. L. Schröder\n\nTotgesagte leben lä
@@ -2592,7 +2592,7 @@ BEGIN:VEVENT
 SUMMARY:Dein Mit-Sing-Konzert
 DTSTART;TZID=Europe/Berlin:20270213T210000
 DTEND;TZID=Europe/Berlin:20270213T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:dein-mit-sing-konzert-20270213-2000@ifg-plattform.de
 DESCRIPTION:Motto: 80er!!!\n\nEinlass: 19:00\n\nDein Mit-Sing-Konzert mit 
  Ohrwurmgarantie!\n\nSing mit mir die besten Hits der 80er!\nEgal ob Profi 
@@ -2605,7 +2605,7 @@ BEGIN:VEVENT
 SUMMARY:Öffentliche Führung
 DTSTART;TZID=Europe/Berlin:20270214T160000
 DTEND;TZID=Europe/Berlin:20270214T170000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:ffentliche-f-hrung-20270214-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 14:45\n\nDer Umbau der sogenannten Gießereihalle zur
   neuen Heimstätte des Museums für Konkrete Kunst und Design (MKKD) nach 
@@ -2626,7 +2626,7 @@ BEGIN:VEVENT
 SUMMARY:Der Diener zweier Herren
 DTSTART;TZID=Europe/Berlin:20270214T200000
 DTEND;TZID=Europe/Berlin:20270215T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-diener-zweier-herren-20270214-1900@ifg-plattform.de
 DESCRIPTION:von Carlo Goldoni Neufassung von Martin Heckmanns • nach den
   Übersetzungen von J. H. Saal und F. L. Schröder\n\nTotgesagte leben lä
@@ -2658,7 +2658,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270215T210000
 DTEND;TZID=Europe/Berlin:20270216T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270215-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2690,7 +2690,7 @@ BEGIN:VEVENT
 SUMMARY:Impro ausprobieren – 5x eintauchen!
 DTSTART;TZID=Europe/Berlin:20270216T193000
 DTEND;TZID=Europe/Berlin:20270216T223000
-DTSTAMP:20261223T230007Z
+DTSTAMP:20261224T230006Z
 UID:impro-ausprobieren-5x-eintauchen-20270216-1930@ifg-plattform.de
 RRULE:FREQ=WEEKLY;UNTIL=20270316T225959Z;INTERVAL=1;BYDAY=TU
 DESCRIPTION:Fünf Einheiten zum Kennenlernen des Improvisationstheaters: s
@@ -2705,7 +2705,7 @@ BEGIN:VEVENT
 SUMMARY:Der Diener zweier Herren
 DTSTART;TZID=Europe/Berlin:20270216T203000
 DTEND;TZID=Europe/Berlin:20270217T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-diener-zweier-herren-20270216-1930@ifg-plattform.de
 DESCRIPTION:von Carlo Goldoni Neufassung von Martin Heckmanns • nach den
   Übersetzungen von J. H. Saal und F. L. Schröder\n\nTotgesagte leben lä
@@ -2737,7 +2737,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270216T210000
 DTEND;TZID=Europe/Berlin:20270217T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270216-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2769,7 +2769,7 @@ BEGIN:VEVENT
 SUMMARY:Das Abschiedsdinner
 DTSTART;TZID=Europe/Berlin:20270217T203000
 DTEND;TZID=Europe/Berlin:20270218T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-abschiedsdinner-20270217-1930@ifg-plattform.de
 DESCRIPTION:Komödie von Matthieu Delaporte und Alexandre de la Patellièr
  e • Deutsch von Georg Holzer\n\nWas soll man tun\, wenn man eine Freunds
@@ -2797,7 +2797,7 @@ BEGIN:VEVENT
 SUMMARY:Die Zimmerschlacht
 DTSTART;TZID=Europe/Berlin:20270217T210000
 DTEND;TZID=Europe/Berlin:20270217T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:die-zimmerschlacht-20270217-2000@ifg-plattform.de
 DESCRIPTION:Tragikomödie\n\nEinlass: 19:40\n\nIm Wohnzimmer von Felix und
   Trude Fürst – einem Ehepaar in den Mitt vierzigern – herrscht dicke 
@@ -2822,7 +2822,7 @@ BEGIN:VEVENT
 SUMMARY:Marimbarpa - „Alles außergewöhnlich"
 DTSTART;TZID=Europe/Berlin:20270218T200000
 DTEND;TZID=Europe/Berlin:20270219T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:marimbarpa-alles-au-ergew-hnlich-20270218-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nWenn Marimbaphon (Bernhard Reitberger) und H
  arfe (Beate Fürbacher) \naufeinandertreffen\, entsteht ein außergewöhnl
@@ -2841,7 +2841,7 @@ BEGIN:VEVENT
 SUMMARY:6. Abonnementkonzert
 DTSTART;TZID=Europe/Berlin:20270218T210000
 DTEND;TZID=Europe/Berlin:20270219T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:6-abonnementkonzert-20270218-2000@ifg-plattform.de
 DESCRIPTION:Dejan Lazić: Klavier - Ariel Zuckermann: Leitung\n\nEr ist ei
  n Klavierpoet. Wenn Dejan Lazić in die Tasten greift\, vereinen sich klas
@@ -2858,7 +2858,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270219T170000
 DTEND;TZID=Europe/Berlin:20270219T190000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:die-sch-ne-und-das-biest-das-musical-20270219-1600@ifg-plattform.de
 DESCRIPTION:Einlass: 15:00\n\nUngeheuer schön: In seinem Musical-Highligh
  t „Die Schöne und das Biest“\, erzählt das Theater Liberi eindrucksv
@@ -2897,7 +2897,7 @@ SUMMARY:Stadtkantine: Late-Night-Show von und mit Jimmy J Junk &amp\; Gäs
  ten
 DTSTART;TZID=Europe/Berlin:20270219T190000
 DTEND;TZID=Europe/Berlin:20270220T005900
-DTSTAMP:20261223T230017Z
+DTSTAMP:20261224T230012Z
 UID:stadtkantine-late-night-show-von-und-mit-jimmy-j-junk-amp-g-sten-20270
  219-1800@ifg-plattform.de
 DESCRIPTION:Hunger? Nicht nach Pommes! Nach Ideen! Ab November öffnet die
@@ -2918,7 +2918,7 @@ BEGIN:VEVENT
 SUMMARY:William Wahl
 DTSTART;TZID=Europe/Berlin:20270219T210000
 DTEND;TZID=Europe/Berlin:20270220T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:william-wahl-20270219-2000@ifg-plattform.de
 DESCRIPTION:wahlweise\n\nEinlass: 19:00\n\nMit "wahlweise" präsentiert Wi
  lliam Wahl sein drittes Programm. \nSeine Wahlgesänge ertönen nicht nur 
@@ -2939,7 +2939,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270219T210000
 DTEND;TZID=Europe/Berlin:20270220T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270219-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -2971,7 +2971,7 @@ BEGIN:VEVENT
 SUMMARY:Noize Attack Vol. 22
 DTSTART;TZID=Europe/Berlin:20270220T193000
 DTEND;TZID=Europe/Berlin:20270221T004000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:noize-attack-vol-22-20270220-1830@ifg-plattform.de
 DESCRIPTION:Flaming Fenix · Mattes · Why · seaweather · Nothing Like Y
  ou\n\nEinlass: 18:00\n\nNoize Attack Vol. 22 bringt fünf Bands ins Kultur
@@ -2993,7 +2993,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270220T203000
 DTEND;TZID=Europe/Berlin:20270221T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:tod-eines-handlungsreisenden-20270220-1930@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -3023,7 +3023,7 @@ BEGIN:VEVENT
 SUMMARY:Tod eines Handlungsreisenden
 DTSTART;TZID=Europe/Berlin:20270221T150000
 DTEND;TZID=Europe/Berlin:20270222T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:tod-eines-handlungsreisenden-20270221-1400@ifg-plattform.de
 DESCRIPTION:von Arthur Miller Deutsch • von Volker Schlöndorff und Flor
  ian Hopf\n\nÜber 30 Jahre lang hat Willy Loman als Handelsvertreter die S
@@ -3053,7 +3053,7 @@ BEGIN:VEVENT
 SUMMARY:Robert Palfrader
 DTSTART;TZID=Europe/Berlin:20270221T200000
 DTEND;TZID=Europe/Berlin:20270222T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:robert-palfrader-20270221-1900@ifg-plattform.de
 DESCRIPTION:Testament\n\nEinlass: 18:00\n\nDas neue Programm! Nicht unbedi
  ngt sein letzter Wille\, aber definitiv sein neues Comedy Solo-Programm. K
@@ -3079,7 +3079,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270221T210000
 DTEND;TZID=Europe/Berlin:20270222T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270221-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3111,7 +3111,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270222T210000
 DTEND;TZID=Europe/Berlin:20270223T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270222-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3143,7 +3143,7 @@ BEGIN:VEVENT
 SUMMARY:Andy Borg
 DTSTART;TZID=Europe/Berlin:20270223T190000
 DTEND;TZID=Europe/Berlin:20270224T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:andy-borg-20270223-1800@ifg-plattform.de
 DESCRIPTION:Solokonzert\n\nEinlass: 17:00\n\nBei Andy Borg bekommt das Pub
  likum\, was es erwartet\, den klassischen Schlager\, die schönsten Oldies
@@ -3195,7 +3195,7 @@ BEGIN:VEVENT
 SUMMARY:Comedy Lounge Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270223T210000
 DTEND;TZID=Europe/Berlin:20270224T230000
-DTSTAMP:20261223T230015Z
+DTSTAMP:20261224T230011Z
 UID:comedy-lounge-ingolstadt-20270223-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 18:00\n\nWecon Netzwerk\npräsentiert\n\nFlorian Simb
  ecks\nComedy Lounge Ingolstadt\nSport Treff und Senners Alm\n \n\nWillkomm
@@ -3221,7 +3221,7 @@ BEGIN:VEVENT
 SUMMARY:Der zugewandte Hund - Sami el Ayachi
 DTSTART;TZID=Europe/Berlin:20270224T210000
 DTEND;TZID=Europe/Berlin:20270225T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-zugewandte-hund-sami-el-ayachi-20270224-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 19:00\n\nDer zugewandte Hund! Und warum er den zugewa
  ndten Menschen braucht.\n\nUnsere Hunde hören uns zu – auch dann\, wenn
@@ -3247,7 +3247,7 @@ BEGIN:VEVENT
 SUMMARY:FEMALE INSTICTS
 DTSTART;TZID=Europe/Berlin:20270225T200000
 DTEND;TZID=Europe/Berlin:20270226T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:female-insticts-20270225-1900@ifg-plattform.de
 DESCRIPTION:Einlass: 18:30\n\nFEMALE INSTINCTS - ein besonderes und spanne
  ndes Jazz Crossover Programm\, das aus dem Herzen spricht:\nStimmen versch
@@ -3275,7 +3275,7 @@ BEGIN:VEVENT
 SUMMARY:Scala &amp\; Kolacny Brothers
 DTSTART;TZID=Europe/Berlin:20270226T210000
 DTEND;TZID=Europe/Berlin:20270227T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:scala-amp-kolacny-brothers-20270226-2000@ifg-plattform.de
 DESCRIPTION:Scala 30 - Rock Classics\n\nEinlass: 19:00\n\nFeiern Sie 30 Ja
  hre Scala &amp\; Kolacny Brothers mit „Scala 30“ \n\nBegleiten Sie uns
@@ -3297,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270226T210000
 DTEND;TZID=Europe/Berlin:20270227T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270226-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3329,7 +3329,7 @@ BEGIN:VEVENT
 SUMMARY:Brauereiführung
 DTSTART;TZID=Europe/Berlin:20270227T163000
 DTEND;TZID=Europe/Berlin:20270227T180000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:brauereif-hrung-20270227-1530@ifg-plattform.de
 DESCRIPTION:Einlass: 10:00\n\nBei unseren regelmäßigen Brauereiführunge
  n führen wir dich ein in die Biergeschichte der Stadt und unserer Brauere
@@ -3348,7 +3348,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20270227T193000
 DTEND;TZID=Europe/Berlin:20270228T000000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20270227-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -3370,7 +3370,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch
 DTSTART;TZID=Europe/Berlin:20270227T210000
 DTEND;TZID=Europe/Berlin:20270228T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-20270227-2000@ifg-plattform.de
 DESCRIPTION:von Marieluise Fleißer\n\nDie Schriftstellerin Gesine lebt mi
  t dem Publizisten Laurenz in einer Beziehung\, durch die sich das zwischen
@@ -3402,7 +3402,7 @@ BEGIN:VEVENT
 SUMMARY:Kombiführung Lechner Museum und Skulpturenpark
 DTSTART;TZID=Europe/Berlin:20270228T120000
 DTEND;TZID=Europe/Berlin:20270228T150000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:kombif-hrung-lechner-museum-und-skulpturenpark-20270228-1100@ifg-platt
  form.de
 DESCRIPTION:Lechner Museum Ingolstadt und Skulpturenpark Obereichstätt\n\
@@ -3425,7 +3425,7 @@ BEGIN:VEVENT
 SUMMARY:Der Diener zweier Herren
 DTSTART;TZID=Europe/Berlin:20270228T200000
 DTEND;TZID=Europe/Berlin:20270301T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-diener-zweier-herren-20270228-1900@ifg-plattform.de
 DESCRIPTION:von Carlo Goldoni Neufassung von Martin Heckmanns • nach den
   Übersetzungen von J. H. Saal und F. L. Schröder\n\nTotgesagte leben lä
@@ -3457,7 +3457,7 @@ BEGIN:VEVENT
 SUMMARY:Jochen Malmsheimer
 DTSTART;TZID=Europe/Berlin:20270303T210000
 DTEND;TZID=Europe/Berlin:20270304T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:jochen-malmsheimer-20270303-2000@ifg-plattform.de
 DESCRIPTION:Ich bin kein Tag für eine Nacht oder: Ein Abend in Holz\n\nEi
  nlass: 19:00\n\nEs geht um‘s Sprechen\, was ja der Titel bereits in beei
@@ -3478,7 +3478,7 @@ BEGIN:VEVENT
 SUMMARY:BR Brettl-Spitzen LIVE
 DTSTART;TZID=Europe/Berlin:20270304T210000
 DTEND;TZID=Europe/Berlin:20270305T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:br-brettl-spitzen-live-20270304-2000@ifg-plattform.de
 DESCRIPTION:Die BR- Brettl-Spitzen – LIVE in Starbesetzung\n\nEinlass: 1
  9:00\n\nDie Sensation ist perfekt: innerhalb der großen 2027-LIVE-TOUR ma
@@ -3551,7 +3551,7 @@ BEGIN:VEVENT
 SUMMARY:Constanze Lindner
 DTSTART;TZID=Europe/Berlin:20270304T210000
 DTEND;TZID=Europe/Berlin:20270305T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:constanze-lindner-20270304-2000@ifg-plattform.de
 DESCRIPTION:Kiosk - Wahnsinn to go\n\nEinlass: 19:00\n\nHier kommt das 5. 
  Soloprogramm einer Frau\, die mit der Wucht eines Kugelblitzes einschlägt
@@ -3586,7 +3586,7 @@ BEGIN:VEVENT
 SUMMARY:Der Sohn
 DTSTART;TZID=Europe/Berlin:20270304T210000
 DTEND;TZID=Europe/Berlin:20270304T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:der-sohn-20270304-2000@ifg-plattform.de
 DESCRIPTION:Schauspiel\n\nEinlass: 19:40\n\nEmpfohlen ab 16 Jahren\n\nNico
  las ist 17 und kein fröhliches\, unbeschwertes Kind mehr. Alles um ihn he
@@ -3613,7 +3613,7 @@ SUMMARY:Die Udo Jürgens Story 2027 - Sein Leben\, seine Liebe\, seine Mus
  ik
 DTSTART;TZID=Europe/Berlin:20270305T203000
 DTEND;TZID=Europe/Berlin:20270306T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:die-udo-j-rgens-story-2027-sein-leben-seine-liebe-seine-musik-20270305
  -1930@ifg-plattform.de
 DESCRIPTION:Das Konzert mit Gabriela Benesch und Sänger &amp\; Pianist Ma
@@ -3641,7 +3641,7 @@ BEGIN:VEVENT
 SUMMARY:Rüdiger Hoffmann
 DTSTART;TZID=Europe/Berlin:20270305T210000
 DTEND;TZID=Europe/Berlin:20270306T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:r-diger-hoffmann-20270305-2000@ifg-plattform.de
 DESCRIPTION:Andererseits…\n\nEinlass: 19:00\n\nEndlich geht der ganz nor
  male Wahnsinn weiter: In seinem neuen Programm „Andererseits“ feiert R
@@ -3659,7 +3659,7 @@ BEGIN:VEVENT
 SUMMARY:Die Unbequeme
 DTSTART;TZID=Europe/Berlin:20270306T010000
 DTEND;TZID=Europe/Berlin:20270322T005900
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230009Z
 UID:die-unbequeme-20270306-0000@ifg-plattform.de
 DESCRIPTION:Ausstellung\n\nGroßes\, auffällig gestaltete Sitzmöbel verw
  andeln den öffentlichen Raum in einen Ort der Begegnung. „Die Unbequeme
@@ -3681,7 +3681,7 @@ BEGIN:VEVENT
 SUMMARY:Wer hat das sagen?
 DTSTART;TZID=Europe/Berlin:20270306T100000
 DTEND;TZID=Europe/Berlin:20270306T180000
-DTSTAMP:20261223T230016Z
+DTSTAMP:20261224T230012Z
 UID:wer-hat-das-sagen-20270306-0900@ifg-plattform.de
 DESCRIPTION:CREATIVE WRITING WORKSHOP #1\n\nEinlass: 08:30\n\nMacht durchz
  ieht unsere Beziehungen\, unsere Sprache und unsere Geschichten. Doch wer 
@@ -3709,7 +3709,7 @@ BEGIN:VEVENT
 SUMMARY:Provinz - Zeitgenössische Positionen
 DTSTART;TZID=Europe/Berlin:20270306T130000
 DTEND;TZID=Europe/Berlin:20270329T015900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:provinz-zeitgen-ssische-positionen-20270306-1200@ifg-plattform.de
 DESCRIPTION:Ausstellung\n\nWas ist Provinz – ein Ort\, ein Gefühl oder 
  eine Zuschreibung? Zwischen Enge und Freiheit\, Herkunft und Aufbruch\, Zu
@@ -3732,7 +3732,7 @@ BEGIN:VEVENT
 SUMMARY:Fleisser.Raum.Stille
 DTSTART;TZID=Europe/Berlin:20270306T140000
 DTEND;TZID=Europe/Berlin:20270306T190000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:fleisser-raum-stille-20270306-1300@ifg-plattform.de
 DESCRIPTION:Langzeit-Performance\n\nEine performative Langzeit-Klanginstal
  lation für Sopran\, Stimme und Live-Elektronik im Geburtshaus Marieluise 
@@ -3753,7 +3753,7 @@ BEGIN:VEVENT
 SUMMARY:Schanzer Death March III
 DTSTART;TZID=Europe/Berlin:20270306T200000
 DTEND;TZID=Europe/Berlin:20270307T000000
-DTSTAMP:20261223T230011Z
+DTSTAMP:20261224T230008Z
 UID:schanzer-death-march-iii-20270306-1900@ifg-plattform.de
 DESCRIPTION:Death Metal Konzert\n\nEinlass: 18:30\n\nSchanzer Death March 
  III – Death Metal in Ingolstadt\n\nAm 6. März 2027 geht der Schanzer De
@@ -3779,7 +3779,7 @@ BEGIN:VEVENT
 SUMMARY:Wer hat das sagen?
 DTSTART;TZID=Europe/Berlin:20270307T100000
 DTEND;TZID=Europe/Berlin:20270307T180000
-DTSTAMP:20261223T230016Z
+DTSTAMP:20261224T230012Z
 UID:wer-hat-das-sagen-20270307-0900@ifg-plattform.de
 DESCRIPTION:CREATIVE WRITING WORKSHOP #2\n\nEinlass: 08:30\n\nMacht durchz
  ieht unsere Beziehungen\, unsere Sprache und unsere Geschichten. Doch wer 
@@ -3807,7 +3807,7 @@ BEGIN:VEVENT
 SUMMARY:Reich und Geheimnisvoll - Frauenspuren in der Archäologie
 DTSTART;TZID=Europe/Berlin:20270307T160000
 DTEND;TZID=Europe/Berlin:20270308T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:reich-und-geheimnisvoll-frauenspuren-in-der-arch-ologie-20270307-1500@
  ifg-plattform.de
 DESCRIPTION:Führung\n\nDas Grab des Tutanchamun\, die Goldmaske des Agame
@@ -3828,7 +3828,7 @@ BEGIN:VEVENT
 SUMMARY:Johann Sebastian Bach: MATTHÄUS-PASSION\, BWV 244
 DTSTART;TZID=Europe/Berlin:20270307T190000
 DTEND;TZID=Europe/Berlin:20270307T220000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:johann-sebastian-bach-matth-us-passion-bwv-244-20270307-1800@ifg-platt
  form.de
 DESCRIPTION:für Soli\, Chor und Orchester\n\nEinlass: 17:00\n\nRoswitha S
@@ -3843,7 +3843,7 @@ BEGIN:VEVENT
 SUMMARY:Fleisser.Raum.Stimme
 DTSTART;TZID=Europe/Berlin:20270307T190000
 DTEND;TZID=Europe/Berlin:20270307T203000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:fleisser-raum-stimme-20270307-1800@ifg-plattform.de
 DESCRIPTION:Konzert-Performance\n\nEine performative Langzeit-Klanginstall
  ation für Sopran\, Stimme und Live-Elektronik im Geburtshaus Marieluise F
@@ -3864,7 +3864,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch von Marie Luise Fleißer
 DTSTART;TZID=Europe/Berlin:20270307T210000
 DTEND;TZID=Europe/Berlin:20270308T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-von-marie-luise-flei-er-20270307-2000@ifg-plattform.d
  e
 DESCRIPTION:Theater\n\nEinlass: 19:30\n\nDie Schriftstellerin Gesine lebt 
@@ -3885,7 +3885,7 @@ BEGIN:VEVENT
 SUMMARY:Hidden Woman Artists - Künstlerinnen aus Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270308T133000
 DTEND;TZID=Europe/Berlin:20270309T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:hidden-woman-artists-k-nstlerinnen-aus-ingolstadt-20270308-1230@ifg-pl
  attform.de
 DESCRIPTION:Vernissage &amp\; Ausstellung\n\nDie Gleichstellungsstelle ste
@@ -3911,7 +3911,7 @@ BEGIN:VEVENT
 SUMMARY:K&amp\;K ist für dich da
 DTSTART;TZID=Europe/Berlin:20270308T193000
 DTEND;TZID=Europe/Berlin:20270309T005900
-DTSTAMP:20261223T230016Z
+DTSTAMP:20261224T230012Z
 UID:k-amp-k-ist-f-r-dich-da-20270308-1830@ifg-plattform.de
 DESCRIPTION:Lecture Performance\n\nDas Künstlerinnenkollektiv und Bündni
  s K&amp\;K Kunst und Kind München rund um Anna Schölß und Gabi Blum set
@@ -3934,7 +3934,7 @@ BEGIN:VEVENT
 SUMMARY:Bauchgefühl - Theater Thikwa &amp\; Hannsjana
 DTSTART;TZID=Europe/Berlin:20270308T210000
 DTEND;TZID=Europe/Berlin:20270309T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:bauchgef-hl-theater-thikwa-amp-hannsjana-20270308-2000@ifg-plattform.d
  e
 DESCRIPTION:Theater Performance\n\nWer möchte ein Baby bekommen und soll 
@@ -3955,7 +3955,7 @@ BEGIN:VEVENT
 SUMMARY:Teresa Reichl
 DTSTART;TZID=Europe/Berlin:20270310T203000
 DTEND;TZID=Europe/Berlin:20270311T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:teresa-reichl-20270310-1930@ifg-plattform.de
 DESCRIPTION:Grober Unfug\n\nEinlass: 18:30\n\nTeresa Reichl hatte in ihrer
   Schulzeit einen einzigen Traum: einen Verweis kassieren - und zwar wegen 
@@ -3974,7 +3974,7 @@ BEGIN:VEVENT
 SUMMARY:Zum Sterben Schön
 DTSTART;TZID=Europe/Berlin:20270310T210000
 DTEND;TZID=Europe/Berlin:20270310T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:zum-sterben-sch-n-20270310-2000@ifg-plattform.de
 DESCRIPTION:Schauspiel\n\nEinlass: 19:40\n\nIn der gefeierten Theaterprodu
  ktion DIE DINGE MEINER ELTERN führte uns Gilla Cremer durch die Haushalts
@@ -4000,7 +4000,7 @@ BEGIN:VEVENT
 SUMMARY:Ingo Schulze: Das Wasser im August
 DTSTART;TZID=Europe/Berlin:20270310T210000
 DTEND;TZID=Europe/Berlin:20270311T005900
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230009Z
 UID:ingo-schulze-das-wasser-im-august-20270310-2000@ifg-plattform.de
 DESCRIPTION:Festival im Festival: Lesung\n\nDie Lesung wird moderiert von 
  Jonas Lüscher.\n\n\nDas Wasser im August\, der neue Roman von Ingo Schulz
@@ -4033,7 +4033,7 @@ BEGIN:VEVENT
 SUMMARY:Von Plattenrock bis Buckler – Wie entsteht eine Schatzkammer?
 DTSTART;TZID=Europe/Berlin:20270311T190000
 DTEND;TZID=Europe/Berlin:20270311T200000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:von-plattenrock-bis-buckler-wie-entsteht-eine-schatzkammer-20270311-18
  00@ifg-plattform.de
 DESCRIPTION:Kuratorenführung am Abend\n\nWie stellt man die Kleidung eine
@@ -4059,7 +4059,7 @@ BEGIN:VEVENT
 SUMMARY:Anke Stelling: Mittelschwere Episode
 DTSTART;TZID=Europe/Berlin:20270311T210000
 DTEND;TZID=Europe/Berlin:20270312T005900
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230009Z
 UID:anke-stelling-mittelschwere-episode-20270311-2000@ifg-plattform.de
 DESCRIPTION:Festival im Festival: Lesung\n\nDie Lesung wird moderiert von 
  Jonas Lüscher.\n\n\nMittelschwere Episode:\nSandra kann nicht mehr. Zwanz
@@ -4099,7 +4099,7 @@ BEGIN:VEVENT
 SUMMARY:Maxi Pongratz
 DTSTART;TZID=Europe/Berlin:20270312T210000
 DTEND;TZID=Europe/Berlin:20270313T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:maxi-pongratz-20270312-2000@ifg-plattform.de
 DESCRIPTION:rum&amp\;num\n\nEinlass: 19:00\n\nMit Wort und Musik geht Maxi
   Pongratz auf seiner neuen Tour den großen Fragen an den Kragen: Wie wird
@@ -4138,7 +4138,7 @@ BEGIN:VEVENT
 SUMMARY:Fegefeuer - zwischen Tanzpalast und Tomorrow
 DTSTART;TZID=Europe/Berlin:20270312T210000
 DTEND;TZID=Europe/Berlin:20270313T005900
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230009Z
 UID:fegefeuer-zwischen-tanzpalast-und-tomorrow-20270312-2000@ifg-plattform
  .de
 DESCRIPTION:Konzert &amp\; Rave\n\nEinlass: 19:00\n\nEine Nacht im Rausch 
@@ -4158,7 +4158,7 @@ BEGIN:VEVENT
 SUMMARY:Urban Sketchers
 DTSTART;TZID=Europe/Berlin:20270313T170000
 DTEND;TZID=Europe/Berlin:20270314T190000
-DTSTAMP:20261223T230016Z
+DTSTAMP:20261224T230012Z
 UID:urban-sketchers-20270313-1600@ifg-plattform.de
 DESCRIPTION:Meeting\n\nWenn gelebte Kultur auf zeichnerische Beobachtung t
  rifft\, entstehen besondere Momentaufnahmen: Die Urban Sketchers begegnen 
@@ -4181,7 +4181,7 @@ BEGIN:VEVENT
 SUMMARY:THERMENKONZERT MIT FURCHTBAR SCHEE
 DTSTART;TZID=Europe/Berlin:20270313T190000
 DTEND;TZID=Europe/Berlin:20270313T230000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:thermenkonzert-mit-furchtbar-schee-20270313-1800@ifg-plattform.de
 DESCRIPTION:As Lebn genießen bei ehrlicher Musik\n\nEinlass: 10:00\n\nFur
  chtbar schee wird’s im März in unserer Therme. Die drei Musiker aus Reg
@@ -4198,7 +4198,7 @@ BEGIN:VEVENT
 SUMMARY:Das Bemerkenswerte Leben der Marieluise Fleißer aus Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270313T190000
 DTEND;TZID=Europe/Berlin:20270314T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:das-bemerkenswerte-leben-der-marieluise-flei-er-aus-ingolstadt-2027031
  3-1800@ifg-plattform.de
 DESCRIPTION:Film\n\nEin Film von Walter Rüdel\n\n\nDer Film entstand 1971
@@ -4220,7 +4220,7 @@ BEGIN:VEVENT
 SUMMARY:Catello Zaubermenü in der Präsidentensuite des Maritim Hotels
 DTSTART;TZID=Europe/Berlin:20270313T193000
 DTEND;TZID=Europe/Berlin:20270314T000000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:catello-zaubermen-in-der-pr-sidentensuite-des-maritim-hotels-20270313-
  1830@ifg-plattform.de
 DESCRIPTION:Menü und Zaubershow als exklusives Event\n\nEinlass: 18:15\n\
@@ -4242,7 +4242,7 @@ BEGIN:VEVENT
 SUMMARY:Swap - Panel und Konzert von Salomea
 DTSTART;TZID=Europe/Berlin:20270313T203000
 DTEND;TZID=Europe/Berlin:20270314T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:swap-panel-und-konzert-von-salomea-20270313-1930@ifg-plattform.de
 DESCRIPTION:Panel und Konzert\n\nPanel: Zu wenig Frauen im Jazz?\nWas brau
  cht es\, um strukturelle Benachteiligungen zu überwinden – jenseits von
@@ -4279,7 +4279,7 @@ BEGIN:VEVENT
 SUMMARY:Öffentliche Führung
 DTSTART;TZID=Europe/Berlin:20270314T160000
 DTEND;TZID=Europe/Berlin:20270314T170000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:ffentliche-f-hrung-20270314-1500@ifg-plattform.de
 DESCRIPTION:Einlass: 14:45\n\nDer Umbau der sogenannten Gießereihalle zur
   neuen Heimstätte des Museums für Konkrete Kunst und Design (MKKD) nach 
@@ -4300,7 +4300,7 @@ BEGIN:VEVENT
 SUMMARY:Re:sonanz - Kammerphilharmonie Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270314T180000
 DTEND;TZID=Europe/Berlin:20270315T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:re-sonanz-kammerphilharmonie-ingolstadt-20270314-1700@ifg-plattform.de
 DESCRIPTION:Konzert der Kammerphilharmonie Ingolstadt\n\nEinlass: 16:00\n\
  nMusik von Komponistinnen – Klangwelten neu entdecken\nImmer stärken dr
@@ -4317,7 +4317,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch von Marie Luise Fleißer
 DTSTART;TZID=Europe/Berlin:20270314T210000
 DTEND;TZID=Europe/Berlin:20270315T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-von-marie-luise-flei-er-20270314-2000@ifg-plattform.d
  e
 DESCRIPTION:Theater\n\nEinlass: 19:30\n\nVon Marieluise Fleißer\n\n\nDie 
@@ -4339,7 +4339,7 @@ BEGIN:VEVENT
 SUMMARY:Konzert mit Cosey Mueller und Vandalisbin
 DTSTART;TZID=Europe/Berlin:20270314T210000
 DTEND;TZID=Europe/Berlin:20270315T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:konzert-mit-cosey-mueller-und-vandalisbin-20270314-2000@ifg-plattform.
  de
 DESCRIPTION:Doppelkonzert\n\nEinlass: 19:30\n\nZwei Künstlerinnen\, zwei 
@@ -4361,7 +4361,7 @@ BEGIN:VEVENT
 SUMMARY:Urban Sketchers
 DTSTART;TZID=Europe/Berlin:20270315T170000
 DTEND;TZID=Europe/Berlin:20270321T190000
-DTSTAMP:20261223T230016Z
+DTSTAMP:20261224T230012Z
 UID:urban-sketchers-20270315-1600@ifg-plattform.de
 DESCRIPTION:Ausstellung\n\nWenn gelebte Kultur auf zeichnerische Beobachtu
  ng trifft\, entstehen besondere Momentaufnahmen: Die Urban Sketchers begeg
@@ -4384,7 +4384,7 @@ BEGIN:VEVENT
 SUMMARY:Pioniere in Ingolstadt
 DTSTART;TZID=Europe/Berlin:20270316T200000
 DTEND;TZID=Europe/Berlin:20270317T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:pioniere-in-ingolstadt-20270316-1900@ifg-plattform.de
 DESCRIPTION:Lesung\n\nEinlass: 18:30\n\nVon Marieluise Fleißer\n\n\nEnsem
  blemitglieder des Stadttheaters Ingolstadt lesen aus der Fassung von 1968\
@@ -4407,7 +4407,7 @@ BEGIN:VEVENT
 SUMMARY:Lucy Van Kuhl: Geschickt Verpackt
 DTSTART;TZID=Europe/Berlin:20270316T210000
 DTEND;TZID=Europe/Berlin:20270316T233000
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230006Z
 UID:lucy-van-kuhl-geschickt-verpackt-20270316-2000@ifg-plattform.de
 DESCRIPTION:Kabarett\n\nEinlass: 19:40\n\nWir leben in einer Zeit\, in der
   oft die Verpackung wichtiger als der Inhalt scheint: Jeder einfache Schok
@@ -4436,7 +4436,7 @@ BEGIN:VEVENT
 SUMMARY:Kevin Vennemann: Die dunkle Kammer
 DTSTART;TZID=Europe/Berlin:20270316T210000
 DTEND;TZID=Europe/Berlin:20270317T005900
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230010Z
 UID:kevin-vennemann-die-dunkle-kammer-20270316-2000@ifg-plattform.de
 DESCRIPTION:Festival im Festival: Lesung\n\nEinlass: 19:30\n\nDie Lesung w
  ird moderiert von Jonas Lüscher.\n\n\nDie dunkle Kammer:\nIm Zentrum dies
@@ -4463,7 +4463,7 @@ BEGIN:VEVENT
 SUMMARY:Teresa Präauer: Eine Liebe\, zehn Tage
 DTSTART;TZID=Europe/Berlin:20270317T210000
 DTEND;TZID=Europe/Berlin:20270318T005900
-DTSTAMP:20261223T230013Z
+DTSTAMP:20261224T230010Z
 UID:teresa-pr-auer-eine-liebe-zehn-tage-20270317-2000@ifg-plattform.de
 DESCRIPTION:Festival im Festival: Lesung\n\nEinlass: 19:30\n\nDie Lesung w
  ird moderiert von Jonas Lüscher.\n\n\nEine Liebe\, zehn Tage:\nNachdem ma
@@ -4495,7 +4495,7 @@ BEGIN:VEVENT
 SUMMARY:Christine Eixenberger
 DTSTART;TZID=Europe/Berlin:20270318T210000
 DTEND;TZID=Europe/Berlin:20270319T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:christine-eixenberger-20270318-2000@ifg-plattform.de
 DESCRIPTION:Einlass: 19:00\n\nViele Rollen macht sich Christine Eixenberge
  r zu eigen\, nicht zuletzt die eigene: Nach dem Studium zur Grundschulle
@@ -4515,7 +4515,7 @@ BEGIN:VEVENT
 SUMMARY:7. Abonnementkonzert
 DTSTART;TZID=Europe/Berlin:20270318T210000
 DTEND;TZID=Europe/Berlin:20270319T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:7-abonnementkonzert-20270318-2000@ifg-plattform.de
 DESCRIPTION:Linus Roth: Violine - Bar Avni: Leitung\n\nFedernd\, brodelnd\
  , funkensprühend: Wenn Linus Roth seine Stradivari-Geige streicht\, erwä
@@ -4534,7 +4534,7 @@ BEGIN:VEVENT
 SUMMARY:Der Tiefseefisch von Marie Luise Fleißer
 DTSTART;TZID=Europe/Berlin:20270318T210000
 DTEND;TZID=Europe/Berlin:20270319T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:der-tiefseefisch-von-marie-luise-flei-er-20270318-2000@ifg-plattform.d
  e
 DESCRIPTION:Theater\n\nEinlass: 19:30\n\nDie Schriftstellerin Gesine lebt 
@@ -4555,7 +4555,7 @@ BEGIN:VEVENT
 SUMMARY:Ernst Molden: Einzelgänge
 DTSTART;TZID=Europe/Berlin:20270319T210000
 DTEND;TZID=Europe/Berlin:20270320T005900
-DTSTAMP:20261223T230011Z
+DTSTAMP:20261224T230008Z
 UID:ernst-molden-einzelg-nge-20270319-2000@ifg-plattform.de
 DESCRIPTION:Jubiläumskonzert des BUND Naturschutz in Ingolstadt\n\nEinlas
  s: 19:00\n\nEin großer Name erstmals in Ingolstadt!\nErnst Molden gilt al
@@ -4572,7 +4572,7 @@ BEGIN:VEVENT
 SUMMARY:Literarische Nacht: Provinz
 DTSTART;TZID=Europe/Berlin:20270320T200000
 DTEND;TZID=Europe/Berlin:20270321T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:literarische-nacht-provinz-20270320-1900@ifg-plattform.de
 DESCRIPTION:Lesung\n\nEinlass: 18:30\n\nDie Literarische Nacht widmet sich
   in diesem Jahr dem Thema PROVINZ und lädt zu einem abwechslungsreichen A
@@ -4594,7 +4594,7 @@ BEGIN:VEVENT
 SUMMARY:Susanne Feiner: Wo der Frosch die Locken hat
 DTSTART;TZID=Europe/Berlin:20270321T180000
 DTEND;TZID=Europe/Berlin:20270322T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:susanne-feiner-wo-der-frosch-die-locken-hat-20270321-1700@ifg-plattfor
  m.de
 DESCRIPTION:feministisch satirische Lesung\n\nEinlass: 16:00\n\nWas ist ei
@@ -4616,7 +4616,7 @@ BEGIN:VEVENT
 SUMMARY:Lydia Benecke
 DTSTART;TZID=Europe/Berlin:20270321T200000
 DTEND;TZID=Europe/Berlin:20270322T005900
-DTSTAMP:20261223T230008Z
+DTSTAMP:20261224T230007Z
 UID:lydia-benecke-20270321-1900@ifg-plattform.de
 DESCRIPTION:Die Psychologie des Bösen - Was sind und tun eigentlich Psych
  opathen?\n\nEinlass: 18:00\n\nLydia Benecke beleuchtet die Gefühls- und G
